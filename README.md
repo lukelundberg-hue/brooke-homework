@@ -2,11 +2,11 @@
 
 A homework site for Brooke, a 6th grader. It keeps the South America practice, Math practice, Advanced RLA weekly quizzes, and the My Grades page.
 
-Answers and written work stay in that browser. Finished scores, and whether a practice is completed, sync between devices through Firebase. New math and social studies assignments get added to `index.html`. A new RLA week is one object appended to `rla-weeks.js`. The page sorts that list by date and shows the newest week first.
+Answers and written work stay in that browser. Finished scores, and whether a practice is completed, sync between devices through Firebase. New math and social studies assignments get added to `index.html`. A new RLA week is one object at the top of `rla-weeks.js`. The page lists that file from newest to oldest and builds a lesson page and a quiz for each object.
 
 Social Studies also includes the South America Review Game. It is a separate question set from the South America Practice Test, with its own id, `sa-review-game`.
 
-RLA is 6th grade Advanced RLA with Mr. Frazier. Each week links to that week's slides. Notes are taken by hand in a journal. The page does not collect them. The quiz for that week uses the same check, hint, wait, and score rules as the other practices. The Nov 16 and Nov 30 research lessons share one quiz, `rla-research-project`.
+RLA is 6th grade Advanced RLA with Mr. Frazier. Each week is a lesson page in the hub, with the class slides linked at the bottom of that page. Notes are taken by hand in a journal. The page does not collect them. The quiz for that week uses the same check, hint, wait, and score rules as the other practices. The week of Nov 30 is the research assignment, quiz id `rla-2026-11-30-quiz`.
 
 Pushes to `main` publish this folder with GitHub Pages.
 

@@ -886,9 +886,91 @@
   }
   .rla-quiz .rla-solution { margin-top: .75rem; }
   [data-rla-reveal] { display: none !important; }
+  .rla-reminder {
+    margin: 0 0 1rem;
+    padding: .8rem .95rem;
+    background: #fff8e8;
+    border: 1px solid #ead7a4;
+    border-radius: .7rem;
+    font-weight: 750;
+  }
+  .rla-lesson .slide, .rla-lesson .rla-project {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: .85rem;
+    margin: 0 0 1rem;
+    overflow: hidden;
+  }
+  .rla-lesson .slide-body, .rla-lesson .rla-project-body { padding: .15rem 1.05rem 1.1rem; }
+  .rla-lesson .slide-body > :first-child, .rla-lesson .rla-project-body > :first-child { margin-top: .85rem; }
+  .rla-lesson h3 { margin: .9rem 0 .4rem; font-size: 1.05rem; }
+  .rla-lesson p { margin: .45rem 0; }
+  .rla-supplies, .rla-steps, .rla-checks { margin: .4rem 0 .2rem; padding-left: 1.2rem; }
+  .rla-supplies li, .rla-steps li { margin: .28rem 0; }
+  .rla-callout, .rla-reveal-box {
+    background: #fff8e8;
+    border: 1px solid #ead7a4;
+    border-radius: .6rem;
+    padding: .75rem .9rem;
+    margin: .75rem 0 .2rem;
+  }
+  .rla-callout strong, .rla-reveal-box strong { display: block; margin-bottom: .15rem; }
+  .rla-cards, .rla-pair { display: grid; gap: .7rem; margin: .75rem 0 .2rem; }
+  .rla-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+  .rla-pair { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+  .rla-part, .rla-sample {
+    background: #f8f5fb;
+    border: 1px solid var(--line);
+    border-radius: .65rem;
+    padding: .75rem .85rem;
+  }
+  .rla-part h3, .rla-sample h3 { margin: 0 0 .3rem; color: var(--accent); font-family: Georgia, serif; }
+  .rla-part p, .rla-sample p { margin: 0; }
+  .rla-sample p { font-family: Georgia, serif; line-height: 1.55; }
+  .rla-part .kicker { margin-bottom: .2rem; }
+  .rla-reveal { margin-top: .85rem; }
+  .rla-project { border-color: #d7b4e4; }
+  .rla-project .rla-part { margin-top: .75rem; }
+  .rla-project a.plain { display: inline-flex; margin-top: .85rem; text-decoration: none; color: var(--accent); }
+  .rla-checks { list-style: none; padding-left: 0; }
+  .rla-checks li { margin: .4rem 0; }
+  .rla-checks label {
+    display: flex;
+    gap: .7rem;
+    align-items: flex-start;
+    min-height: 2.75rem;
+    padding: .55rem .7rem;
+    border: 1px solid var(--line);
+    border-radius: .55rem;
+    background: white;
+    font-weight: 650;
+  }
+  .rla-checks input { width: 1.2rem; height: 1.2rem; margin-top: .15rem; accent-color: var(--accent); flex-shrink: 0; }
+  .rla-lesson-end {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    align-items: center;
+    margin: .4rem 0 1.2rem;
+  }
+  .rla-lesson-end a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: .45rem .95rem;
+    border-radius: .55rem;
+    font-weight: 750;
+    text-decoration: none;
+  }
+  .rla-lesson-end .primary { background: var(--accent); color: white; border: 1px solid var(--accent); }
+  .rla-lesson-end .primary:hover { background: #462c70; }
+  .rla-lesson-end .plain { color: var(--accent); background: white; border: 1px solid var(--line); }
+  .rla-lesson-end .plain:hover { background: var(--tint); }
+  .rla-back { display: inline-block; margin: .35rem 0 .2rem; font-weight: 750; color: var(--accent); }
   @media (max-width: 31rem) {
     .rla-quiz .rla-tools button,
-    .rla-quiz .rla-actions button { width: 100%; }
+    .rla-quiz .rla-actions button,
+    .rla-lesson-end a { width: 100%; }
   }
 
   #sa-review-game .sg-round { scroll-margin-top: 5.5rem; }
@@ -1153,7 +1235,7 @@
           <span class="jersey-num" aria-hidden="true">18</span>
         </span>
         <div class="tile-copy">
-          <div class="kicker"><span id="rla-count">6 to do</span> · Story Era</div>
+          <div class="kicker"><span id="rla-count">1 to do</span> · Story Era</div>
           <h3>RLA</h3>
           <p>Weekly notes and quizzes for Advanced RLA.</p>
           <p class="tagline">Read the page, then take the quiz.</p>
@@ -1222,10 +1304,10 @@
   <section id="rla" class="screen" hidden aria-labelledby="rla-title">
     <div class="index-heading">
       <h2 id="rla-title" tabindex="-1">RLA</h2>
-      <p>6th grade Advanced RLA, Mr. Frazier. Newest week is first. Open the slides, take notes by hand in your journal, then take the quiz.</p>
+      <p>6th grade Advanced RLA, Mr. Frazier. Newest week is first. Read the lesson, take notes by hand in your journal, then take the quiz.</p>
     </div>
     <a class="rla-classroom" href="https://classroom.google.com/c/ODcxOTY0MTMxMDA4" target="_blank" rel="noopener noreferrer">Open Classroom</a>
-    <p class="note">The slides and Classroom open in a new tab. They need the school Google login. This page does not collect typed notes.</p>
+    <p class="note">Classroom opens in a new tab and needs the school Google login. This page does not collect typed notes.</p>
     <p class="note empty-note" id="rla-empty" hidden>You're all caught up. Finished assignments are under Completed.</p>
     <div class="index-cards" id="rla-active"></div>
     <details class="completed-fold" id="rla-completed-fold" hidden>
@@ -5257,7 +5339,9 @@
 
   function rlaWeekOk(week) {
     if (!week || typeof week.id !== 'string' || !ITEM_ID.test(week.id)) return false;
+    if (!week.lessonId || !ITEM_ID.test(week.lessonId) || week.lessonId === week.id) return false;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(week.date || '')) return false;
+    if (!Array.isArray(week.slides) || !week.slides.length) return false;
     if (!Array.isArray(week.questions) || !week.questions.length) return false;
     return week.questions.every(question => {
       if (!question || typeof question.prompt !== 'string' || !question.prompt.trim()) return false;
@@ -5270,20 +5354,270 @@
     });
   }
 
+  function rlaLessonChecks() {
+    if (!state.rlaLessonChecks || typeof state.rlaLessonChecks !== 'object' || Array.isArray(state.rlaLessonChecks)) {
+      state.rlaLessonChecks = {};
+    }
+    return state.rlaLessonChecks;
+  }
+
+  function rlaExternalLink(href, label, detail) {
+    const anchor = document.createElement('a');
+    anchor.href = href;
+    anchor.target = '_blank';
+    anchor.rel = 'noopener noreferrer';
+    anchor.className = 'plain';
+    anchor.textContent = label;
+    anchor.setAttribute('aria-label', label + (detail ? ': ' + detail : '') + ' (opens in a new tab)');
+    return anchor;
+  }
+
+  function renderRlaBlocks(parent, blocks) {
+    (blocks || []).forEach(block => {
+      if (!block || !block.type) return;
+      if (block.type === 'note') {
+        const note = document.createElement('p');
+        note.textContent = block.text || '';
+        parent.append(note);
+        return;
+      }
+      if (block.type === 'list' || block.type === 'steps') {
+        if (block.title) {
+          const heading = document.createElement('h3');
+          heading.textContent = block.title;
+          parent.append(heading);
+        }
+        const list = document.createElement(block.type === 'steps' ? 'ol' : 'ul');
+        list.className = block.type === 'steps' ? 'rla-steps' : 'rla-supplies';
+        (block.items || []).forEach(item => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          list.append(li);
+        });
+        parent.append(list);
+        return;
+      }
+      if (block.type === 'callout') {
+        const box = document.createElement('div');
+        box.className = 'rla-callout';
+        if (block.title) {
+          const strong = document.createElement('strong');
+          strong.textContent = block.title;
+          box.append(strong);
+        }
+        const text = document.createElement('p');
+        text.textContent = block.text || '';
+        box.append(text);
+        parent.append(box);
+        return;
+      }
+      if (block.type === 'cards') {
+        const grid = document.createElement('div');
+        grid.className = 'rla-cards';
+        (block.items || []).forEach(item => {
+          const card = document.createElement('article');
+          card.className = 'rla-part';
+          const heading = document.createElement('h3');
+          heading.textContent = item.title || '';
+          const text = document.createElement('p');
+          text.textContent = item.text || '';
+          card.append(heading, text);
+          grid.append(card);
+        });
+        parent.append(grid);
+        return;
+      }
+      if (block.type === 'pair') {
+        const grid = document.createElement('div');
+        grid.className = 'rla-pair';
+        [{ title: block.leftTitle, text: block.left }, { title: block.rightTitle, text: block.right }].forEach(item => {
+          const sample = document.createElement('article');
+          sample.className = 'rla-sample';
+          const heading = document.createElement('h3');
+          heading.textContent = item.title || '';
+          const text = document.createElement('p');
+          text.textContent = item.text || '';
+          sample.append(heading, text);
+          grid.append(sample);
+        });
+        parent.append(grid);
+        return;
+      }
+      if (block.type === 'reveal') {
+        const wrap = document.createElement('div');
+        wrap.className = 'rla-reveal';
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'plain';
+        button.textContent = block.button || 'Show';
+        button.setAttribute('aria-expanded', 'false');
+        const panel = document.createElement('div');
+        panel.className = 'rla-reveal-box';
+        panel.hidden = true;
+        const text = document.createElement('p');
+        text.textContent = block.text || '';
+        panel.append(text);
+        button.addEventListener('click', () => {
+          const open = panel.hidden;
+          panel.hidden = !open;
+          button.setAttribute('aria-expanded', String(open));
+          button.textContent = open ? (block.hide || 'Hide') : (block.button || 'Show');
+        });
+        wrap.append(button, panel);
+        parent.append(wrap);
+      }
+    });
+  }
+
+  function renderRlaLesson(week, reminderText) {
+    const section = document.createElement('section');
+    section.id = week.lessonId;
+    section.className = 'screen rla-lesson';
+    section.hidden = true;
+    section.setAttribute('aria-labelledby', week.lessonId + '-title');
+    const head = document.createElement('div');
+    head.className = 'index-heading';
+    const kicker = document.createElement('div');
+    kicker.className = 'kicker';
+    kicker.textContent = 'Mr. Frazier · Advanced RLA · ' + week.week;
+    const title = document.createElement('h2');
+    title.id = week.lessonId + '-title';
+    title.tabIndex = -1;
+    title.textContent = week.title;
+    head.append(kicker, title);
+    const reminder = document.createElement('p');
+    reminder.className = 'rla-reminder';
+    reminder.textContent = reminderText;
+    section.append(head, reminder);
+    week.slides.forEach(slide => {
+      const card = document.createElement('article');
+      card.className = 'slide';
+      const slideHead = document.createElement('div');
+      slideHead.className = 'section-head';
+      const inner = document.createElement('div');
+      const slideKicker = document.createElement('div');
+      slideKicker.className = 'kicker';
+      slideKicker.textContent = slide.kicker || '';
+      const heading = document.createElement('h2');
+      heading.textContent = slide.title || '';
+      inner.append(slideKicker, heading);
+      slideHead.append(inner);
+      const body = document.createElement('div');
+      body.className = 'slide-body';
+      renderRlaBlocks(body, slide.blocks);
+      card.append(slideHead, body);
+      section.append(card);
+    });
+    const project = week.project;
+    if (project) {
+      const panel = document.createElement('section');
+      panel.className = 'rla-project';
+      panel.setAttribute('aria-labelledby', week.lessonId + '-project-title');
+      const panelHead = document.createElement('div');
+      panelHead.className = 'section-head';
+      const panelInner = document.createElement('div');
+      const panelKicker = document.createElement('div');
+      panelKicker.className = 'kicker';
+      panelKicker.textContent = 'From the class doc';
+      const panelTitle = document.createElement('h2');
+      panelTitle.id = week.lessonId + '-project-title';
+      panelTitle.textContent = project.title || 'Project details';
+      panelInner.append(panelKicker, panelTitle);
+      panelHead.append(panelInner);
+      const panelBody = document.createElement('div');
+      panelBody.className = 'rla-project-body';
+      if (project.until) {
+        const until = document.createElement('p');
+        until.className = 'rla-callout';
+        until.textContent = project.until;
+        panelBody.append(until);
+      }
+      if (project.intro) {
+        const intro = document.createElement('p');
+        intro.textContent = project.intro;
+        panelBody.append(intro);
+      }
+      (project.parts || []).forEach(part => {
+        const article = document.createElement('article');
+        article.className = 'rla-part';
+        if (part.note) {
+          const note = document.createElement('div');
+          note.className = 'kicker';
+          note.textContent = part.note;
+          article.append(note);
+        }
+        const heading = document.createElement('h3');
+        heading.textContent = part.title || '';
+        const text = document.createElement('p');
+        text.textContent = part.text || '';
+        article.append(heading, text);
+        panelBody.append(article);
+      });
+      if (project.docHref) {
+        const docLink = rlaExternalLink(project.docHref, 'Open doc', project.docLabel || 'Project instructions');
+        docLink.className = 'plain';
+        panelBody.append(docLink);
+      }
+      if (Array.isArray(project.checks) && project.checks.length) {
+        const checkHeading = document.createElement('h3');
+        checkHeading.textContent = 'Progress checklist';
+        const help = document.createElement('p');
+        help.className = 'note';
+        help.textContent = 'Check these off as you finish them. The checks stay on this device. They are not part of the quiz score.';
+        const list = document.createElement('ul');
+        list.className = 'rla-checks';
+        const saved = rlaLessonChecks()[week.lessonId];
+        project.checks.forEach((item, index) => {
+          const li = document.createElement('li');
+          const label = document.createElement('label');
+          const input = document.createElement('input');
+          input.type = 'checkbox';
+          input.checked = !!(saved && saved[index]);
+          input.addEventListener('change', () => {
+            const bucket = rlaLessonChecks();
+            const next = Array.isArray(bucket[week.lessonId]) ? bucket[week.lessonId].slice() : [];
+            next[index] = input.checked;
+            bucket[week.lessonId] = next;
+            save();
+          });
+          const span = document.createElement('span');
+          span.textContent = item;
+          label.append(input, span);
+          li.append(label);
+          list.append(li);
+        });
+        panelBody.append(checkHeading, help, list);
+      }
+      panel.append(panelHead, panelBody);
+      section.append(panel);
+    }
+    const end = document.createElement('div');
+    end.className = 'rla-lesson-end';
+    if (week.slidesHref) end.append(rlaExternalLink(week.slidesHref, 'Open slides', week.slidesTitle || week.title));
+    const quizLink = document.createElement('a');
+    quizLink.className = 'primary';
+    quizLink.href = '#' + week.id;
+    quizLink.textContent = 'Take the quiz';
+    end.append(quizLink);
+    section.append(end);
+    return section;
+  }
+
   function mountRlaWeeks() {
     const active = document.getElementById('rla-active');
     const mount = document.getElementById('rla-mount');
     if (!active || !mount || !Array.isArray(window.RLA_WEEKS)) return;
-    const weeks = window.RLA_WEEKS.filter(rlaWeekOk).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    const weeks = window.RLA_WEEKS.filter(rlaWeekOk);
     weeks.forEach((week, index) => {
       const questions = week.questions;
+      const reminderText = 'Take notes by hand in your journal from these slides, then take the quiz.';
       const card = document.createElement('article');
       card.className = 'index-card assignment-card';
       card.dataset.assignment = week.id;
       card.dataset.subject = 'rla';
       card.dataset.order = String(index);
-      const openQuiz = document.createElement('a');
-      openQuiz.href = '#' + week.id;
+      const openLesson = document.createElement('a');
+      openLesson.href = '#' + week.lessonId;
       const cardKicker = document.createElement('div');
       cardKicker.className = 'kicker';
       cardKicker.textContent = 'Mr. Frazier · Advanced RLA · ' + week.week;
@@ -5291,10 +5625,6 @@
       cardTitle.textContent = week.title;
       const blurb = document.createElement('p');
       blurb.textContent = week.blurb || '';
-      const hasDoc = (week.links || []).some(item => item && item.kind === 'doc');
-      const reminderText = hasDoc
-        ? 'Take notes by hand in your journal from these slides and the class doc, then take the quiz.'
-        : 'Take notes by hand in your journal from these slides, then take the quiz.';
       const reminder = document.createElement('p');
       reminder.className = 'note';
       reminder.textContent = reminderText;
@@ -5307,28 +5637,12 @@
       cardPass.dataset.passFor = week.id;
       cardPass.dataset.passKind = 'card';
       cardPass.hidden = true;
-      openQuiz.append(cardKicker, cardTitle, blurb, reminder, cardScore, cardPass);
-      const linkRow = document.createElement('div');
-      linkRow.className = 'rla-links';
-      (week.links || []).forEach(item => {
-        if (!item || !item.href) return;
-        const anchor = document.createElement('a');
-        anchor.href = item.href;
-        anchor.target = '_blank';
-        anchor.rel = 'noopener noreferrer';
-        const label = document.createElement('span');
-        label.className = 'rla-link-label';
-        label.textContent = item.kind === 'doc' ? 'Open doc' : 'Open slides';
-        const detail = document.createElement('span');
-        detail.className = 'rla-link-detail';
-        detail.textContent = item.title || '';
-        anchor.append(label, detail);
-        const kindLabel = item.kind === 'doc' ? 'Open doc' : 'Open slides';
-        anchor.setAttribute('aria-label', kindLabel + ': ' + (item.title || 'class page') + ' (opens in a new tab)');
-        linkRow.append(anchor);
-      });
-      card.append(openQuiz, linkRow);
+      openLesson.append(cardKicker, cardTitle, blurb, reminder, cardScore, cardPass);
+      card.append(openLesson);
       active.append(card);
+
+      mount.append(renderRlaLesson(week, reminderText));
+      rlaScreenIds.add(week.lessonId);
 
       const section = document.createElement('section');
       section.id = week.id;
@@ -5344,12 +5658,16 @@
       title.id = week.id + '-title';
       title.tabIndex = -1;
       title.textContent = week.title;
+      const back = document.createElement('a');
+      back.className = 'rla-back';
+      back.href = '#' + week.lessonId;
+      back.textContent = 'Back to the lesson';
       const rules = document.createElement('p');
       rules.textContent = 'Each question has two tries, and a correct answer counts on either try. A miss shows how to work it, then waits 2 minutes before the second try. Choices are mixed up, and they lock after Check.';
       const headNote = document.createElement('p');
       headNote.className = 'note';
       headNote.textContent = reminderText;
-      head.append(headKicker, title, rules, headNote, linkRow.cloneNode(true));
+      head.append(headKicker, title, back, rules, headNote);
 
       const progressBox = document.createElement('div');
       progressBox.className = 'progress-box';
@@ -5538,7 +5856,6 @@
       }));
     });
   }
-
   mountRlaWeeks();
 
   const screens = [...document.querySelectorAll('.screen')];
@@ -5809,6 +6126,7 @@
     if (event.submitter?.value !== 'reset') return;
     state = freshState();
     save();
+    document.querySelectorAll('#rla-mount .rla-checks input').forEach(input => { input.checked = false; });
     clearSaPractice();
     gradedQuizzes.forEach(quiz => quiz.clear());
     sgHold = '';
