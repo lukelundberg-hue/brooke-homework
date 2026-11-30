@@ -222,7 +222,15 @@
       linear-gradient(180deg, #f8e6cb, #e8c89a);
     border-color: #6d2a86;
   }
-  #home .home-tile-math:hover, #home .home-tile-ss:hover { border-color: #2a123c; }
+  #home .home-tile-rla {
+    background:
+      linear-gradient(#fff 0 0) 12% 18% / 76% 2px no-repeat,
+      linear-gradient(#fff 0 0) 12% 32% / 76% 2px no-repeat,
+      linear-gradient(#fff 0 0) 12% 46% / 62% 2px no-repeat,
+      linear-gradient(180deg, #f7d7ea, #e7c4ef);
+    border-color: #6d2a86;
+  }
+  #home .home-tile-math:hover, #home .home-tile-ss:hover, #home .home-tile-rla:hover { border-color: #2a123c; }
   #home .tile-top {
     display: flex; align-items: center; justify-content: space-between; min-height: 4.4rem;
   }
@@ -238,7 +246,7 @@
   #home .index-card h3 { color: #2a1834; margin-bottom: .3rem; }
   #home .index-card p { color: #4a3d58; }
   #home .tagline { margin-top: .4rem; font-weight: 750; color: #6e244c; }
-  #home .home-tile-ss .jersey-num { color: #5b2178d0; text-shadow: none; }
+  #home .home-tile-ss .jersey-num, #home .home-tile-rla .jersey-num { color: #5b2178d0; text-shadow: none; }
   @media (max-width: 68rem) {
     .hero-ball { display: none; }
   }
@@ -791,6 +799,98 @@
     #ratios-rates .shade-grid i { width: 100%; height: auto; aspect-ratio: 1; }
   }
 
+  .rla-classroom {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    margin: 0 0 .85rem;
+    padding: .4rem .95rem;
+    border-radius: 999px;
+    background: var(--accent);
+    color: white;
+    font-weight: 750;
+    text-decoration: none;
+  }
+  .rla-classroom:hover { background: #462c70; }
+  .rla-links { display: flex; flex-direction: column; align-items: stretch; gap: .45rem; margin-top: .85rem; }
+  .index-heading .rla-links { margin-top: .85rem; }
+  .rla-links a {
+    display: flex;
+    flex-direction: column;
+    gap: .05rem;
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 750;
+    border: 1px solid var(--line);
+    border-radius: .55rem;
+    padding: .45rem .7rem;
+    background: white;
+  }
+  .rla-links a:hover { background: var(--tint); }
+  .rla-link-detail { font-weight: 650; color: var(--muted); font-size: .85rem; }
+  .rla-quiz .rla-tools, .rla-quiz .rla-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: .35rem 0 .75rem;
+  }
+  .rla-quiz .rla-actions { margin-top: .75rem; margin-bottom: 0; }
+  .rla-quiz .choice { align-items: flex-start; cursor: pointer; position: relative; }
+  .rla-quiz .choice input {
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-top: .22rem;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .rla-quiz .choice-text { flex: 1; min-width: 0; }
+  .rla-quiz .choice:has(input:checked) {
+    border-color: var(--accent);
+    background: #f6f0fd;
+    box-shadow: inset 3px 0 0 var(--accent);
+  }
+  .rla-quiz .choice.is-correct,
+  .rla-quiz .choice.is-correct:has(input:checked) {
+    background: #eaf6ef;
+    border-color: #6eaa88;
+    box-shadow: none;
+  }
+  .rla-quiz .choice.is-wrong,
+  .rla-quiz .choice.is-wrong:has(input:checked) {
+    background: #fff0eb;
+    border-color: #cf9589;
+    box-shadow: none;
+  }
+  .rla-quiz .rla-excerpt {
+    margin: .15rem 0 .8rem;
+    padding: .7rem .85rem;
+    background: #f8f5fb;
+    border-left: 3px solid var(--accent);
+    border-radius: .35rem;
+    font-family: Georgia, serif;
+    white-space: pre-wrap;
+  }
+  .rla-quiz .rla-hint {
+    background: #fff8e8;
+    border: 1px solid #ead7a4;
+    border-radius: .5rem;
+    padding: .55rem .75rem;
+    margin: .65rem 0 0;
+    font-weight: 650;
+  }
+  .rla-quiz .rla-hint:not([hidden])::before {
+    content: "How to work it";
+    display: block;
+    font-weight: 750;
+    margin-bottom: .15rem;
+  }
+  .rla-quiz .rla-solution { margin-top: .75rem; }
+  [data-rla-reveal] { display: none !important; }
+  @media (max-width: 31rem) {
+    .rla-quiz .rla-tools button,
+    .rla-quiz .rla-actions button { width: 100%; }
+  }
+
   #sa-review-game .sg-round { scroll-margin-top: 5.5rem; }
   #sa-review-game .sg-hud {
     position: sticky;
@@ -994,6 +1094,7 @@
       <a href="#home">Home</a>
       <a href="#math">Math</a>
       <a href="#social-studies">Social Studies</a>
+      <a href="#rla">RLA</a>
       <a href="grades.html">My Grades</a>
     </nav>
   </div>
@@ -1006,7 +1107,7 @@
   <section id="home" class="screen" aria-labelledby="home-title">
     <div class="index-heading">
       <h2 id="home-title" tabindex="-1">Choose a subject</h2>
-      <p>Two courts are open. Grab a jersey, then start the assignment.</p>
+      <p>Three courts are open. Grab a jersey, then start the assignment.</p>
     </div>
     <div class="bracelet" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <div class="index-cards">
@@ -1040,6 +1141,22 @@
           <h3>Social Studies</h3>
           <p>Practice the South America test, or play the review game.</p>
           <p class="tagline">Read the rally, then send it back.</p>
+        </div>
+      </a>
+      <a class="index-card home-tile home-tile-rla" href="#rla">
+        <span class="tile-top">
+          <svg class="sport-icon" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M10 16h20c3 4 4 6 4 10v26c0-5-2-7-6-9H10V16z" fill="#fff6fb" stroke="#2a1834" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M54 16H34c-3 4-4 6-4 10v26c0-5 2-7 6-9h18V16z" fill="#fde8f6" stroke="#2a1834" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M32 18v30" fill="none" stroke="#e45d9a" stroke-width="2.2"/>
+          </svg>
+          <span class="jersey-num" aria-hidden="true">18</span>
+        </span>
+        <div class="tile-copy">
+          <div class="kicker"><span id="rla-count">6 to do</span> · Story Era</div>
+          <h3>RLA</h3>
+          <p>Weekly notes and quizzes for Advanced RLA.</p>
+          <p class="tagline">Read the page, then take the quiz.</p>
         </div>
       </a>
     </div>
@@ -1102,6 +1219,21 @@
       </div>
     </details>
   </section>
+  <section id="rla" class="screen" hidden aria-labelledby="rla-title">
+    <div class="index-heading">
+      <h2 id="rla-title" tabindex="-1">RLA</h2>
+      <p>6th grade Advanced RLA, Mr. Frazier. Newest week is first. Open the slides, take notes by hand in your journal, then take the quiz.</p>
+    </div>
+    <a class="rla-classroom" href="https://classroom.google.com/c/ODcxOTY0MTMxMDA4" target="_blank" rel="noopener noreferrer">Open Classroom</a>
+    <p class="note">The slides and Classroom open in a new tab. They need the school Google login. This page does not collect typed notes.</p>
+    <p class="note empty-note" id="rla-empty" hidden>You're all caught up. Finished assignments are under Completed.</p>
+    <div class="index-cards" id="rla-active"></div>
+    <details class="completed-fold" id="rla-completed-fold" hidden>
+      <summary>Completed <span id="rla-completed-count">(0)</span></summary>
+      <div class="index-cards" id="rla-completed"></div>
+    </details>
+  </section>
+  <div id="rla-mount"></div>
   <section id="sa-practice-test" class="screen" hidden aria-labelledby="sa-title">
     <div class="index-heading">
       <div class="kicker">Mr. Connolly · 6th period · Practice · Based on the South America Notes slides</div>
@@ -3122,6 +3254,7 @@
     <button class="primary" value="reset">Start over</button>
   </form>
 </dialog>
+<script src="rla-weeks.js"></script>
 <script>
 (() => {
   'use strict';
@@ -3837,7 +3970,7 @@
   }
 
   function refreshCompletionUI() {
-    ['math', 'social'].forEach(subject => {
+    ['math', 'social', 'rla'].forEach(subject => {
       const cards = [...document.querySelectorAll('[data-subject="' + subject + '"]')];
       cards.sort((a, b) => Number(a.dataset.order) - Number(b.dataset.order));
       const active = document.getElementById(subject + '-active');
@@ -3861,6 +3994,9 @@
     });
     document.getElementById('math-count').textContent = countPhrase(document.getElementById('math-active').querySelectorAll('[data-assignment]').length);
     document.getElementById('social-count').textContent = countPhrase(document.getElementById('social-active').querySelectorAll('[data-assignment]').length);
+    const rlaCount = document.getElementById('rla-count');
+    const rlaActive = document.getElementById('rla-active');
+    if (rlaCount && rlaActive) rlaCount.textContent = countPhrase(rlaActive.querySelectorAll('[data-assignment]').length);
     paintScores();
     paintPassNotes();
     paintSync();
@@ -4036,7 +4172,7 @@
     block.querySelectorAll('input, textarea').forEach(field => {
       field.disabled = locked;
     });
-    const button = block.querySelector('[data-sa-check], [data-rr-check], [data-fdp-check], [data-sg-check]');
+    const button = block.querySelector('[data-sa-check], [data-rr-check], [data-fdp-check], [data-sg-check], [data-rla-check]');
     if (button) button.disabled = locked;
   }
 
@@ -4058,7 +4194,7 @@
   }
 
   function labelCheck(block, entry) {
-    const button = block.querySelector('[data-sa-check], [data-rr-check], [data-fdp-check], [data-sg-check]');
+    const button = block.querySelector('[data-sa-check], [data-rr-check], [data-fdp-check], [data-sg-check], [data-rla-check]');
     if (!button) return;
     if (block.dataset.practice === 'open') button.textContent = 'Practice check';
     else if (questionWaiting(entry)) button.textContent = 'Locked';
@@ -4124,7 +4260,12 @@
         qid = block.dataset.saQ;
         itemId = 'sa-practice-test';
       } else {
-        const quiz = gradedQuizzes.find(item => block.hasAttribute('data-' + item.qAttr));
+        const quiz = gradedQuizzes.find(item => {
+          if (!block.hasAttribute('data-' + item.qAttr)) return false;
+          if (!item.rootId) return true;
+          const root = document.getElementById(item.rootId);
+          return !!(root && root.contains(block));
+        });
         if (!quiz) return;
         qid = block.getAttribute('data-' + quiz.qAttr);
         itemId = quiz.itemId;
@@ -4921,7 +5062,7 @@
       blocks().forEach(paint);
     }
 
-    return { bind, clear, paintAll, updateChrome, itemId: config.itemId, qAttr: config.qAttr };
+    return { bind, clear, paintAll, updateChrome, itemId: config.itemId, qAttr: config.qAttr, rootId: config.rootId };
   }
 
   gradedQuizzes = [
@@ -5112,6 +5253,294 @@
     updateSaChrome();
   }
 
+  const rlaScreenIds = new Set();
+
+  function rlaWeekOk(week) {
+    if (!week || typeof week.id !== 'string' || !ITEM_ID.test(week.id)) return false;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(week.date || '')) return false;
+    if (!Array.isArray(week.questions) || !week.questions.length) return false;
+    return week.questions.every(question => {
+      if (!question || typeof question.prompt !== 'string' || !question.prompt.trim()) return false;
+      if (!Array.isArray(question.choices) || question.choices.length < 2) return false;
+      const ids = question.choices.map(choice => choice && choice.id);
+      if (new Set(ids).size !== ids.length) return false;
+      if (!ids.includes(question.answer)) return false;
+      return typeof question.hint === 'string' && question.hint.trim()
+        && typeof question.solution === 'string' && question.solution.trim();
+    });
+  }
+
+  function mountRlaWeeks() {
+    const active = document.getElementById('rla-active');
+    const mount = document.getElementById('rla-mount');
+    if (!active || !mount || !Array.isArray(window.RLA_WEEKS)) return;
+    const weeks = window.RLA_WEEKS.filter(rlaWeekOk).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    weeks.forEach((week, index) => {
+      const questions = week.questions;
+      const card = document.createElement('article');
+      card.className = 'index-card assignment-card';
+      card.dataset.assignment = week.id;
+      card.dataset.subject = 'rla';
+      card.dataset.order = String(index);
+      const openQuiz = document.createElement('a');
+      openQuiz.href = '#' + week.id;
+      const cardKicker = document.createElement('div');
+      cardKicker.className = 'kicker';
+      cardKicker.textContent = 'Mr. Frazier · Advanced RLA · ' + week.week;
+      const cardTitle = document.createElement('h3');
+      cardTitle.textContent = week.title;
+      const blurb = document.createElement('p');
+      blurb.textContent = week.blurb || '';
+      const hasDoc = (week.links || []).some(item => item && item.kind === 'doc');
+      const reminderText = hasDoc
+        ? 'Take notes by hand in your journal from these slides and the class doc, then take the quiz.'
+        : 'Take notes by hand in your journal from these slides, then take the quiz.';
+      const reminder = document.createElement('p');
+      reminder.className = 'note';
+      reminder.textContent = reminderText;
+      const cardScore = document.createElement('p');
+      cardScore.className = 'card-score';
+      cardScore.dataset.scoreFor = week.id;
+      cardScore.hidden = true;
+      const cardPass = document.createElement('p');
+      cardPass.className = 'pass-note';
+      cardPass.dataset.passFor = week.id;
+      cardPass.dataset.passKind = 'card';
+      cardPass.hidden = true;
+      openQuiz.append(cardKicker, cardTitle, blurb, reminder, cardScore, cardPass);
+      const linkRow = document.createElement('div');
+      linkRow.className = 'rla-links';
+      (week.links || []).forEach(item => {
+        if (!item || !item.href) return;
+        const anchor = document.createElement('a');
+        anchor.href = item.href;
+        anchor.target = '_blank';
+        anchor.rel = 'noopener noreferrer';
+        const label = document.createElement('span');
+        label.className = 'rla-link-label';
+        label.textContent = item.kind === 'doc' ? 'Open doc' : 'Open slides';
+        const detail = document.createElement('span');
+        detail.className = 'rla-link-detail';
+        detail.textContent = item.title || '';
+        anchor.append(label, detail);
+        const kindLabel = item.kind === 'doc' ? 'Open doc' : 'Open slides';
+        anchor.setAttribute('aria-label', kindLabel + ': ' + (item.title || 'class page') + ' (opens in a new tab)');
+        linkRow.append(anchor);
+      });
+      card.append(openQuiz, linkRow);
+      active.append(card);
+
+      const section = document.createElement('section');
+      section.id = week.id;
+      section.className = 'screen rla-quiz';
+      section.hidden = true;
+      section.setAttribute('aria-labelledby', week.id + '-title');
+      const head = document.createElement('div');
+      head.className = 'index-heading';
+      const headKicker = document.createElement('div');
+      headKicker.className = 'kicker';
+      headKicker.textContent = cardKicker.textContent;
+      const title = document.createElement('h2');
+      title.id = week.id + '-title';
+      title.tabIndex = -1;
+      title.textContent = week.title;
+      const rules = document.createElement('p');
+      rules.textContent = 'Each question has two tries, and a correct answer counts on either try. A miss shows how to work it, then waits 2 minutes before the second try. Choices are mixed up, and they lock after Check.';
+      const headNote = document.createElement('p');
+      headNote.className = 'note';
+      headNote.textContent = reminderText;
+      head.append(headKicker, title, rules, headNote, linkRow.cloneNode(true));
+
+      const progressBox = document.createElement('div');
+      progressBox.className = 'progress-box';
+      const meta = document.createElement('div');
+      meta.className = 'progress-meta';
+      meta.setAttribute('aria-live', 'polite');
+      const scoreStrong = document.createElement('strong');
+      scoreStrong.className = 'rla-score';
+      scoreStrong.textContent = '0 of ' + questions.length + ' correct';
+      const checkedSpan = document.createElement('span');
+      checkedSpan.className = 'rla-checked';
+      checkedSpan.textContent = '0 of ' + questions.length + ' checked';
+      meta.append(scoreStrong, checkedSpan);
+      const bar = document.createElement('progress');
+      bar.id = week.id + '-progress';
+      bar.max = String(questions.length);
+      bar.value = '0';
+      bar.setAttribute('aria-label', week.title + ' score');
+      progressBox.append(meta, bar);
+
+      const lesson = document.createElement('section');
+      lesson.className = 'lesson';
+      const sectionHead = document.createElement('div');
+      sectionHead.className = 'section-head';
+      const sectionHeadInner = document.createElement('div');
+      const lessonKicker = document.createElement('div');
+      lessonKicker.className = 'kicker';
+      lessonKicker.textContent = questions.length + ' questions';
+      const lessonTitle = document.createElement('h2');
+      lessonTitle.textContent = 'Quiz';
+      sectionHeadInner.append(lessonKicker, lessonTitle);
+      sectionHead.append(sectionHeadInner);
+      const lessonBody = document.createElement('div');
+      lessonBody.className = 'lesson-body';
+      const spec = {};
+      questions.forEach((question, qIndex) => {
+        const qid = 'q' + (qIndex + 1);
+        spec[qid] = { type: 'choice', answer: question.answer };
+        const block = document.createElement('div');
+        block.className = 'question';
+        block.dataset.rla = qid;
+        const h3 = document.createElement('h3');
+        h3.id = week.id + '-' + qid + '-title';
+        const number = document.createElement('span');
+        number.className = 'number';
+        number.textContent = String(qIndex + 1);
+        const prompt = document.createElement('span');
+        prompt.textContent = question.prompt;
+        h3.append(number, prompt);
+        block.append(h3);
+        if (question.excerpt) {
+          const excerpt = document.createElement('p');
+          excerpt.className = 'rla-excerpt';
+          excerpt.textContent = question.excerpt;
+          block.append(excerpt);
+        }
+        const options = document.createElement('div');
+        options.className = 'options';
+        options.setAttribute('role', 'radiogroup');
+        options.setAttribute('aria-labelledby', h3.id);
+        question.choices.forEach((choice, choiceIndex) => {
+          const label = document.createElement('label');
+          label.className = 'choice';
+          const input = document.createElement('input');
+          input.type = 'radio';
+          input.name = week.id + '-' + qid;
+          input.value = choice.id;
+          input.setAttribute('data-rla-single', '');
+          const letter = document.createElement('span');
+          letter.className = 'letter';
+          letter.textContent = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[choiceIndex] || '';
+          const text = document.createElement('span');
+          text.className = 'choice-text';
+          text.textContent = choice.text;
+          label.append(input, letter, text);
+          options.append(label);
+        });
+        const actions = document.createElement('div');
+        actions.className = 'rla-actions';
+        const check = document.createElement('button');
+        check.type = 'button';
+        check.className = 'primary';
+        check.setAttribute('data-rla-check', qid);
+        check.textContent = 'Check';
+        actions.append(check);
+        const feedback = document.createElement('p');
+        feedback.className = 'feedback';
+        feedback.id = week.id + '-' + qid + '-feedback';
+        feedback.setAttribute('role', 'status');
+        const hint = document.createElement('p');
+        hint.className = 'rla-hint';
+        hint.hidden = true;
+        hint.textContent = question.hint;
+        const solution = document.createElement('div');
+        solution.className = 'model-answer rla-solution';
+        solution.hidden = true;
+        const solutionTitle = document.createElement('h3');
+        solutionTitle.textContent = 'Solution';
+        const solutionText = document.createElement('p');
+        solutionText.textContent = question.solution;
+        solution.append(solutionTitle, solutionText);
+        block.append(options, actions, feedback, hint, solution);
+        lessonBody.append(block);
+      });
+      lesson.append(sectionHead, lessonBody);
+
+      const tools = document.createElement('div');
+      tools.className = 'rla-tools';
+      const retry = document.createElement('button');
+      retry.type = 'button';
+      retry.className = 'plain';
+      retry.id = week.id + '-retry';
+      retry.textContent = 'Retry missed questions';
+      const restart = document.createElement('button');
+      restart.type = 'button';
+      restart.className = 'plain';
+      restart.id = week.id + '-restart';
+      restart.textContent = 'Start over';
+      tools.append(retry, restart);
+      const endNote = document.createElement('p');
+      endNote.className = 'note';
+      endNote.id = week.id + '-end-note';
+      endNote.setAttribute('role', 'status');
+      const practicePass = document.createElement('p');
+      practicePass.className = 'pass-note';
+      practicePass.dataset.passFor = week.id;
+      practicePass.dataset.passKind = 'practice';
+      practicePass.hidden = true;
+      section.append(head, progressBox, lesson, tools, endNote, practicePass);
+      mount.append(section);
+
+      const dialog = document.createElement('dialog');
+      dialog.id = week.id + '-reset';
+      dialog.setAttribute('aria-labelledby', week.id + '-reset-title');
+      const dialogTop = document.createElement('div');
+      dialogTop.className = 'dialog-top';
+      const dialogTitle = document.createElement('h2');
+      dialogTitle.className = 'dialog-title';
+      dialogTitle.id = week.id + '-reset-title';
+      dialogTitle.textContent = 'Start this quiz over?';
+      dialogTop.append(dialogTitle);
+      const dialogBody = document.createElement('div');
+      dialogBody.className = 'dialog-body';
+      const dialogCopy = document.createElement('p');
+      dialogCopy.textContent = 'This clears answers for this RLA quiz only. Your other assignments stay as they are.';
+      dialogBody.append(dialogCopy);
+      const form = document.createElement('form');
+      form.method = 'dialog';
+      form.className = 'dialog-actions';
+      const keep = document.createElement('button');
+      keep.className = 'plain';
+      keep.value = 'cancel';
+      keep.autofocus = true;
+      keep.textContent = 'Keep my answers';
+      const resetBtn = document.createElement('button');
+      resetBtn.className = 'primary';
+      resetBtn.value = 'reset';
+      resetBtn.textContent = 'Start over';
+      form.append(keep, resetBtn);
+      dialog.append(dialogTop, dialogBody, form);
+      document.body.append(dialog);
+
+      rlaScreenIds.add(week.id);
+      gradedQuizzes.push(createGradedQuiz({
+        itemId: week.id,
+        stateKey: week.id,
+        rootId: week.id,
+        qAttr: 'rla',
+        singleSelector: 'input[data-rla-single]',
+        fieldSelector: '[data-rla-field]',
+        fieldData: 'rlaField',
+        checkSelector: '[data-rla-check]',
+        checkData: 'rlaCheck',
+        revealSelector: '[data-rla-reveal]',
+        hintClass: 'rla-hint',
+        solutionClass: 'rla-solution',
+        scoreClass: 'rla-score',
+        checkedClass: 'rla-checked',
+        progressId: week.id + '-progress',
+        noteId: week.id + '-end-note',
+        retrySelector: '#' + week.id + '-retry',
+        restartSelector: '#' + week.id + '-restart',
+        resetDialogId: week.id + '-reset',
+        titleId: week.id + '-title',
+        spec
+      }));
+    });
+  }
+
+  mountRlaWeeks();
+
   const screens = [...document.querySelectorAll('.screen')];
   const navLinks = [...document.querySelectorAll('.nav-links a')];
   let currentScreen;
@@ -5121,7 +5550,8 @@
     const known = screens.find(item => item.id === route)?.id || 'home';
     const mathScreen = known === 'ratios-rates' || known === 'fractions-decimals-percents';
     const socialScreen = known === 'sa-practice-test' || known === 'sa-review-game';
-    const subject = socialScreen ? 'social-studies' : mathScreen ? 'math' : known;
+    const rlaScreen = rlaScreenIds.has(known);
+    const subject = rlaScreen ? 'rla' : socialScreen ? 'social-studies' : mathScreen ? 'math' : known;
     screens.forEach(item => { item.hidden = item.id !== known; });
     navLinks.forEach(link => {
       if (link.hash === '#' + subject) link.setAttribute('aria-current', 'page');

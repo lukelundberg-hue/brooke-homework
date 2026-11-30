@@ -1,10 +1,12 @@
 # Brooke's homework hub
 
-A homework site for Brooke, a 6th grader. It keeps three things: the South America practice test, Math Unit 4 practice for ratios and rates, and the My Grades page.
+A homework site for Brooke, a 6th grader. It keeps the South America practice, Math practice, Advanced RLA weekly quizzes, and the My Grades page.
 
-Answers and written work stay in that browser. Finished scores, and whether a practice is completed, sync between devices through Firebase. New assignments get added to `index.html`.
+Answers and written work stay in that browser. Finished scores, and whether a practice is completed, sync between devices through Firebase. New math and social studies assignments get added to `index.html`. A new RLA week is one object appended to `rla-weeks.js`. The page sorts that list by date and shows the newest week first.
 
 Social Studies also includes the South America Review Game. It is a separate question set from the South America Practice Test, with its own id, `sa-review-game`.
+
+RLA is 6th grade Advanced RLA with Mr. Frazier. Each week links to that week's slides. Notes are taken by hand in a journal. The page does not collect them. The quiz for that week uses the same check, hint, wait, and score rules as the other practices. The Nov 16 and Nov 30 research lessons share one quiz, `rla-research-project`.
 
 Pushes to `main` publish this folder with GitHub Pages.
 
