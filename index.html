@@ -135,6 +135,14 @@
   }
   .nav-links a[aria-current] { background: var(--gold); color: #2a1834; border-color: var(--gold); font-weight: 750; }
   .nav-links a:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+  .classroom-link {
+    display: inline-flex; align-items: center; max-width: 100%;
+    min-height: 2.75rem; margin: 0 0 .95rem; padding: .35rem 1rem;
+    color: #2a1834; background: var(--gold); border: 1px solid #f3d36a;
+    border-radius: 999px; text-decoration: none; font-weight: 750;
+  }
+  .classroom-link:hover { background: #f0c84a; }
+  .classroom-link:focus-visible { outline: 2px solid white; outline-offset: 3px; }
   .index-heading { margin-bottom: .9rem; }
   .index-heading p { margin: .4rem 0 0; color: var(--muted); }
   .index-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
@@ -1169,6 +1177,7 @@
     <path d="M12 14c7 6 11 12 11 18s-4 12-11 18M52 14c-7 6-11 12-11 18s4 12 11 18" fill="none" stroke="#7a2e10" stroke-width="2.2"/>
   </svg>
   <div class="wrap">
+    <a class="classroom-link" href="https://classroom.google.com/" target="_blank" rel="noopener">Google Classroom</a>
     <div class="kicker"><span class="spark" aria-hidden="true">✦ </span>Brooke's practice court<span class="spark" aria-hidden="true"> ✦</span></div>
     <h1>Hey Brooke!</h1>
     <p>Choose a subject and work through an assignment at your own pace.</p>
