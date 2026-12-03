@@ -1,6 +1,6 @@
 {
   "_readme": "Update this file when new grades are posted. The page reads this file and builds the table and cards. Keep Math and Social Studies first; table and card order follows this list. cycle1, cycle2, and cycle3 are cycle averages; use null when a cycle has no grade yet. The page computes Overall as the average of the cycles that have grades, rounded to a whole number. assignments are Cycle 3 only. The page sorts them most recent first (same date keeps the order here). score X means excused and is not counted. End date with * when the portal had no due date. category is DG (daily grade) or A (assessment).",
-  "header": "Grades as of Fri 11/20 (school closed 11/23-27)",
+  "header": "Grades as of 12/03/2026",
   "courses": [
     {
       "name": "MATH - 6 ADV",
@@ -23,8 +23,8 @@
       "cycle2": 77,
       "cycle3": 79,
       "assignments": [
-        { "name": "South America Test", "score": 50, "category": "A", "date": "11/19" },
         { "name": "South American Test Review", "score": 90, "category": "DG", "date": "11/19" },
+        { "name": "South America Test", "score": 50, "category": "A", "date": "11/19" },
         { "name": "Ancient Greek Webquest", "score": 94, "category": "DG", "date": "11/19" },
         { "name": "Map of Europe", "score": 100, "category": "DG", "date": "11/13" },
         { "name": "South American Geography and Countries", "score": 75, "category": "DG", "date": "11/06" },
@@ -61,8 +61,8 @@
         { "name": "Warm up2", "score": 100, "category": "DG", "date": "11/06" },
         { "name": "Pop Quiz", "score": "X", "category": "A", "date": "11/06" },
         { "name": "Warm-up1", "score": 100, "category": "DG", "date": "11/05" },
-        { "name": "Unit 3 Test", "score": 88, "category": "A", "date": "10/30" },
-        { "name": "Energy Notes", "score": "X", "category": "DG", "date": "10/30" }
+        { "name": "Energy Notes", "score": "X", "category": "DG", "date": "10/30" },
+        { "name": "Unit 3 Test", "score": 88, "category": "A", "date": "10/30" }
       ]
     },
     {
@@ -83,24 +83,48 @@
       "teacher": "Brittney D. Jackson",
       "cycle1": 94,
       "cycle2": 100,
-      "cycle3": null,
-      "assignments": []
+      "cycle3": 100,
+      "assignments": [
+        { "name": "ratios", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "rates", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "fractions", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Decimals", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Percent", "score": 100, "category": "DG", "date": "12/03*" }
+      ]
     },
     {
       "name": "Musical Theatre",
       "teacher": "Corrina C. Weatherly",
       "cycle1": 91,
       "cycle2": 100,
-      "cycle3": null,
-      "assignments": []
+      "cycle3": 100,
+      "assignments": [
+        { "name": "Voice", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Diction", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Rehearsal Day", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Start of Something New", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Hallway", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Tory Boy Be cutting the net", "score": 100, "category": "A", "date": "12/03*" },
+        { "name": "Sharpay All Day", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Wildcat Cheer", "score": 100, "category": "DG", "date": "12/03*" }
+      ]
     },
     {
       "name": "THEATRE INTRO",
       "teacher": "Corrina C. Weatherly",
       "cycle1": 100,
       "cycle2": 100,
-      "cycle3": null,
-      "assignments": []
+      "cycle3": 100,
+      "assignments": [
+        { "name": "Poem Performance Day 1", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Poem Performance Day 2 (non rehearsal)", "score": 100, "category": "A", "date": "12/03*" },
+        { "name": "Poem Memorization", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Poison Frog", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Play Discussion Day", "score": 100, "category": "A", "date": "12/03*" },
+        { "name": "Sharing Circle", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "Partner Work", "score": 100, "category": "DG", "date": "12/03*" },
+        { "name": "OAP View", "score": 100, "category": "DG", "date": "12/03*" }
+      ]
     },
     {
       "name": "BEGBAND",

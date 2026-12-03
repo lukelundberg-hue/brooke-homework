@@ -1,6 +1,6 @@
 {
   "_readme": "Update this file when new grades are posted. The page reads this file and builds the table. Each course name opens that course's Cycle 3 assignments. Table order follows this list. cycle1, cycle2, and cycle3 are cycle averages; use null when a cycle has no grade yet. The page computes Overall as the average of the cycles that have grades, rounded to a whole number. assignments are Cycle 3 only. The page sorts them most recent first (same date keeps the order here). score X means excused and is not counted. A score string like 0.0/0 is ungraded and shows as — (not counted). A score string like 2.0/0 shows as +2 bonus. End date with * when the portal had no due date. category is DG (daily grade) or A (assessment).",
-  "header": "Grades as of 11/23/2026",
+  "header": "Grades as of 12/03/2026",
   "courses": [
     {
       "name": "P1 ROYALS DANCE",
@@ -33,6 +33,8 @@
       "cycle2": 92,
       "cycle3": 100,
       "assignments": [
+        { "name": "Listening Skills - Project", "score": 100, "category": "DG", "date": "12/01" },
+        { "name": "Informational Paper Project", "score": 100, "category": "A", "date": "11/30" },
         { "name": "Project Prep", "score": 100, "category": "DG", "date": "11/19" },
         { "name": "Summary Practice", "score": 100, "category": "DG", "date": "11/17" },
         { "name": "SCR: Text Features Advance Author's Purpose", "score": "0.0/0", "category": "DG", "date": "11/09" },
@@ -47,8 +49,10 @@
       "cycle2": 96,
       "cycle3": 96,
       "assignments": [
+        { "name": "Mitosis & Meiosis Task Cards", "score": 100, "category": "DG", "date": "11/30" },
         { "name": "Chromosome Structure Quiz", "score": 90, "category": "A", "date": "11/13" },
         { "name": "Mitosis Virtual Lab Report", "score": 100, "category": "DG", "date": "11/11" },
+        { "name": "Mitosis Virtual Lab Participation", "score": 100, "category": "DG", "date": "11/11" },
         { "name": "Chromosome Structure Word Search", "score": 96, "category": "DG", "date": "11/10" },
         { "name": "Unit 4 Review", "score": 100, "category": "DG", "date": "11/05" },
         { "name": "Unit 4 Exam", "score": 98, "category": "A", "date": "11/05" },
