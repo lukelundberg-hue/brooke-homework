@@ -30,6 +30,13 @@
     border-bottom: 1px solid var(--line);
   }
   .hero p { color: var(--muted); margin: .45rem 0 0; max-width: 38rem; }
+  .classroom-link {
+    display: inline-flex; align-items: center; max-width: 100%;
+    min-height: 2.5rem; margin: 0 0 .9rem; padding: .3rem 1rem;
+    color: #111214; background: var(--accent); border: 1px solid var(--accent);
+    border-radius: 999px; text-decoration: none; font-weight: 650;
+  }
+  .classroom-link:hover { background: #d7e0e8; border-color: #d7e0e8; }
   h1, h2, h3 { font-family: inherit; font-weight: 650; line-height: 1.2; }
   h1 { margin: 0; font-size: clamp(1.7rem, 4.5vw, 2.15rem); letter-spacing: -.02em; }
   h2 { margin: .15rem 0 0; font-size: clamp(1.2rem, 3.4vw, 1.45rem); }
@@ -188,6 +195,7 @@
 <body>
 <header class="hero">
   <div class="wrap">
+    <a class="classroom-link" href="https://classroom.google.com/" target="_blank" rel="noopener">Google Classroom</a>
     <h1>Ava's School Portal</h1>
     <p>Averages for each class, plus the latest Cycle 3 assignments.</p>
   </div>
