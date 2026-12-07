@@ -1,14 +1,17 @@
 {
   "_readme": "Update this file when new grades are posted. The page reads this file and builds the table. Each course name opens that course's Cycle 3 assignments. Table order follows this list. cycle1, cycle2, and cycle3 are cycle averages; use null when a cycle has no grade yet. The page computes Overall as the average of the cycles that have grades, rounded to a whole number. assignments are Cycle 3 only. The page sorts them most recent first (same date keeps the order here). score X means excused and is not counted. A score string like 0.0/0 is ungraded and shows as — (not counted). A score string like 2.0/0 shows as +2 bonus. End date with * when the portal had no due date. category is DG (daily grade) or A (assessment).",
-  "header": "Grades as of 12/03/2026",
+  "header": "Grades as of 12/07/2026",
   "courses": [
     {
       "name": "P1 ROYALS DANCE",
       "teacher": "Jennifer D. Brosang",
       "cycle1": 97,
       "cycle2": 96,
-      "cycle3": 95,
+      "cycle3": 96,
       "assignments": [
+        { "name": "Competition Dance 2 Choreo", "score": 100, "category": "A", "date": "12/07" },
+        { "name": "Mini Royals Clinic", "score": 100, "category": "DG", "date": "12/07" },
+        { "name": "Week Nov 30 Participation", "score": 100, "category": "DG", "date": "12/04" },
         { "name": "Week Nov 16 Partcipation", "score": 100, "category": "DG", "date": "11/20" },
         { "name": "Competition Dance Choreo", "score": 95, "category": "A", "date": "11/18" },
         { "name": "1st Varsity BBall Game", "score": 100, "category": "A", "date": "11/17" },
@@ -49,6 +52,8 @@
       "cycle2": 96,
       "cycle3": 96,
       "assignments": [
+        { "name": "Unit 5 Exam", "score": 89, "category": "A", "date": "12/10" },
+        { "name": "Unit 5 Review", "score": 100, "category": "DG", "date": "12/03" },
         { "name": "Mitosis & Meiosis Task Cards", "score": 100, "category": "DG", "date": "11/30" },
         { "name": "Chromosome Structure Quiz", "score": 90, "category": "A", "date": "11/13" },
         { "name": "Mitosis Virtual Lab Report", "score": 100, "category": "DG", "date": "11/11" },
