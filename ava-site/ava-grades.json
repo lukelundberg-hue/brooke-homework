@@ -1,6 +1,6 @@
 {
   "_readme": "Update this file when new grades are posted. The page reads this file and builds the table. Each course name opens that course's Cycle 3 assignments. Table order follows this list. cycle1, cycle2, and cycle3 are cycle averages; use null when a cycle has no grade yet. The page computes Overall as the average of the cycles that have grades, rounded to a whole number. assignments are Cycle 3 only. The page sorts them most recent first (same date keeps the order here). score X means excused and is not counted. A score string like 0.0/0 is ungraded and shows as — (not counted). A score string like 2.0/0 shows as +2 bonus. End date with * when the portal had no due date. category is DG (daily grade) or A (assessment).",
-  "header": "Grades as of 12/07/2026",
+  "header": "Grades as of 12/09/2026",
   "courses": [
     {
       "name": "P1 ROYALS DANCE",
@@ -52,6 +52,7 @@
       "cycle2": 96,
       "cycle3": 96,
       "assignments": [
+        { "name": "DNA Reading Assignment", "score": 100, "category": "DG", "date": "12/11" },
         { "name": "Unit 5 Exam", "score": 89, "category": "A", "date": "12/10" },
         { "name": "Unit 5 Review", "score": 100, "category": "DG", "date": "12/03" },
         { "name": "Mitosis & Meiosis Task Cards", "score": 100, "category": "DG", "date": "11/30" },
@@ -130,8 +131,13 @@
       "teacher": "JAMES D. TAYLOR",
       "cycle1": 100,
       "cycle2": 96,
-      "cycle3": 91,
+      "cycle3": 92,
       "assignments": [
+        { "name": "Class Participation 2", "score": 100, "category": "DG", "date": "12/18" },
+        { "name": "Review Day", "score": 100, "category": "DG", "date": "12/11" },
+        { "name": "Regions of the Andes", "score": 94, "category": "DG", "date": "12/04" },
+        { "name": "South America Map", "score": 100, "category": "DG", "date": "12/03" },
+        { "name": "Class Participation 1", "score": 100, "category": "DG", "date": "11/20" },
         { "name": "WG Lat & Long South America", "score": 96, "category": "DG", "date": "11/19" },
         { "name": "Central America and the Caribbean Test", "score": 81, "category": "A", "date": "11/13" },
         { "name": "Bonus Question Central America Test", "score": "2.0/0", "category": "A", "date": "11/13" },
