@@ -14,6 +14,327 @@
 //   solution is shown only after a second miss.
 window.RLA_WEEKS = [
   {
+    id: 'rla-2026-12-07-quiz',
+    lessonId: 'rla-2026-12-07',
+    date: '2026-12-07',
+    week: 'Week of Dec 7',
+    title: 'Body paragraphs, the conclusion, and the presentation',
+    blurb: 'A topic sentence, evidence, and an explanation, then the conclusion and the slides.',
+    slidesHref: 'https://docs.google.com/presentation/d/12cI1hSeEL5aDlFANIqSogyzkhl5891UwbrjW4MYvOM4/edit',
+    slidesTitle: '12/7 Body Paragraph, Conclusion, and Presentation Slides',
+    slides: [
+      {
+        kicker: 'Slide 1',
+        title: 'Welcome in!',
+        blocks: [
+          { type: 'list', title: 'You will need', items: ['Chromebook'] },
+          { type: 'callout', text: 'This week we are: Defining and working on the research assignment. The work is the body paragraphs, the conclusion, and the presentation.' }
+        ]
+      },
+      {
+        kicker: 'Slide 2',
+        title: 'Daily Prompt #55',
+        blocks: [
+          { type: 'callout', title: 'NoRedInk quick write', text: 'Log in through Clever and open NoRedInk. The quick write is "Is Anybody Out There?" Then start the body paragraphs.' }
+        ]
+      },
+      {
+        kicker: 'Slide 3',
+        title: 'Paragraph parts',
+        blocks: [
+          { type: 'note', text: 'Every body paragraph has three parts.' },
+          {
+            type: 'cards',
+            items: [
+              { title: 'Topic sentence', text: 'Covers everything in the paragraph.' },
+              { title: 'Evidence', text: 'Facts from your sources.' },
+              { title: 'Explanation', text: 'A sentence that links the evidence to the topic sentence. Use the "So what?" test.' }
+            ]
+          }
+        ]
+      },
+      {
+        kicker: 'Slide 4',
+        title: 'Important dates',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              'Friday, Dec 11: essays are officially due.',
+              'Monday and Tuesday, Dec 14 and 15: presentations start, and the research notes (the papers) are due.',
+              'Wednesday, Dec 16: the Research Essay assignment in Classroom is due. Wednesday and Thursday, Dec 16 and 17, are the last days to turn the essay in, with a 10-point penalty.',
+              'Wednesday and Thursday, Dec 16 and 17: DMAC testing, with a review beforehand.'
+            ]
+          }
+        ]
+      },
+      {
+        kicker: 'Slide 5',
+        title: 'Body paragraph 1: How does your animal live?',
+        blocks: [
+          {
+            type: 'list',
+            title: 'Include',
+            items: [
+              'Where it lives',
+              'Whether it lives alone or in a group'
+            ]
+          },
+          { type: 'callout', title: 'Topic sentence stem', text: 'The [animal] is interesting because it [one important fact about how it lives, eats, or is affected by people].' }
+        ]
+      },
+      {
+        kicker: 'Slide 6',
+        title: 'Body paragraph 2: How does your animal find food?',
+        blocks: [
+          {
+            type: 'list',
+            title: 'Include',
+            items: [
+              'What it eats',
+              'What eats it'
+            ]
+          },
+          { type: 'callout', title: 'Same topic sentence stem', text: 'The [animal] is interesting because it [one important fact about how it lives, eats, or is affected by people].' }
+        ]
+      },
+      {
+        kicker: 'Slide 7',
+        title: 'Body paragraph 3: How do humans affect the animal?',
+        blocks: [
+          {
+            type: 'list',
+            title: 'Include',
+            items: [
+              'Whether it is endangered',
+              'Whether it hurts humans'
+            ]
+          },
+          { type: 'callout', title: 'Same topic sentence stem', text: 'The [animal] is interesting because it [one important fact about how it lives, eats, or is affected by people].' }
+        ]
+      },
+      {
+        kicker: 'Slide 8',
+        title: 'Writing a conclusion',
+        blocks: [
+          { type: 'note', text: 'The conclusion is three sentences. Do not add new information.' },
+          {
+            type: 'steps',
+            items: [
+              'Restate the topic.',
+              'Summarize the body paragraphs.',
+              'Leave a final thought for the reader.'
+            ]
+          }
+        ]
+      },
+      {
+        kicker: 'Slide 9',
+        title: 'Research animal presentation',
+        blocks: [
+          {
+            type: 'steps',
+            items: [
+              'Title slide that introduces the animal.',
+              'At least 4 pictures of the animal.',
+              'Two slides with two facts.',
+              'One slide with a question you still have.',
+              'Present clearly to the class. The limit is 3 minutes.'
+            ]
+          },
+          { type: 'callout', text: 'Use the Animal Presentation Rubric as the checklist for the talk.' }
+        ]
+      },
+      {
+        kicker: 'Slide 10',
+        title: 'Research Presentation Example',
+        blocks: [
+          { type: 'note', text: 'The class example is a toucan presentation. It shows a title, facts, and a question you still have.' },
+          {
+            type: 'cards',
+            items: [
+              { title: 'Meet the toucan', text: 'Toucans are brightly colored tropical birds of the Americas.' },
+              { title: 'The beak', text: 'The beak is light. It is made of keratin, with air pockets.' },
+              { title: 'The nest', text: 'Toucans nest in tree holes, such as old woodpecker holes or natural cavities. They do not dig their own.' },
+              { title: 'A question still open', text: 'Why do toucan beaks come in so many colors?' }
+            ]
+          }
+        ]
+      },
+      {
+        kicker: 'Slide 11',
+        title: 'Which paragraph is clearer?',
+        blocks: [
+          {
+            type: 'pair',
+            leftTitle: 'Paragraph A',
+            left: 'The toucan is interesting because it lives in the tropical Americas and nests in a hole it does not dig. Toucans are tropical birds of the Americas. They nest in tree holes, including old woodpecker holes and natural cavities, and they do not dig their own. So a hole that is already there is part of how a toucan lives.',
+            rightTitle: 'Paragraph B',
+            right: 'The toucan is interesting because it nests in tree holes. The beak is light and made of keratin with air pockets, and the essay is due on Friday. Why do toucan beaks come in so many colors? People may affect the animal, and the presentation has a 3-minute limit.'
+          },
+          {
+            type: 'reveal',
+            button: 'Show which one is clearer',
+            hide: 'Hide the answer',
+            text: 'A is clearer. The topic sentence is about how the toucan lives, and the other sentences stay there: it lives in the tropical Americas, it nests in tree holes it does not dig, and the explanation says why that hole matters. B leaves the topic. The light beak, the Friday due date, the color question, people, and the time limit do not fit under a sentence about the nest.'
+          }
+        ]
+      }
+    ],
+    project: {
+      title: 'Essay and presentation',
+      until: 'Essays are officially due Friday, Dec 11. The Research Essay assignment in Classroom is due Wednesday, Dec 16.',
+      docHref: 'https://docs.google.com/document/d/1twxqrG2Cg_ZmPhuaER9bY88SKxFFUgE_gzMHlKX54N4/edit',
+      docLabel: 'Informational Essay Rubric and Peer Check',
+      intro: 'Finish the three body paragraphs and the conclusion, then build the slides. Presentations start Monday and Tuesday, Dec 14 and 15, and the research notes (the papers) are due then. Dec 16 and 17 are the last days to turn the essay in, with a 10-point penalty, and those days are also DMAC testing, with a review beforehand.',
+      parts: [
+        {
+          title: 'The body',
+          note: 'Three paragraphs.',
+          text: 'Each body paragraph has a topic sentence that covers the whole paragraph, evidence (facts from sources), and an explanation that links the evidence to the topic sentence. Use the "So what?" test. Paragraph 1 is how the animal lives: where it lives, and whether it lives alone or in a group. Paragraph 2 is how it finds food: what it eats, and what eats it. Paragraph 3 is how humans affect it: whether it is endangered, and whether it hurts humans. Stem: "The [animal] is interesting because it [one important fact about how it lives, eats, or is affected by people]."'
+        },
+        {
+          title: 'The conclusion',
+          note: 'Three sentences. No new information.',
+          text: 'Restate the topic, summarize the body paragraphs, and leave a final thought for the reader. Do not add new information. The Informational Essay Rubric and Peer Check is the guide for the writing.'
+        },
+        {
+          title: 'The presentation',
+          note: '3 minutes, said clearly.',
+          text: 'Use a title slide that introduces the animal, at least 4 pictures of the animal, two slides with two facts, and one slide with a question you still have. The Animal Presentation Rubric is the checklist. The Research Presentation Example uses a toucan: brightly colored tropical birds of the Americas, a light beak made of keratin with air pockets, nests in tree holes they do not dig, and the question of why the beaks come in so many colors.'
+        }
+      ],
+      checks: [
+        'Three body paragraphs, each with a topic sentence, evidence, and an explanation',
+        'Conclusion: restate the topic, summarize the body, and a final thought, with no new information',
+        'Slides ready for Dec 14 and 15, and research notes ready to turn in'
+      ]
+    },
+    questions: [
+      {
+        prompt: 'A body paragraph for this essay has three parts. Which list matches this week?',
+        choices: [
+          { id: 'a', text: 'A title, a picture, and a question you still have' },
+          { id: 'b', text: 'A topic sentence, evidence, and an explanation' },
+          { id: 'c', text: 'A daily prompt, a due date, and a penalty' },
+          { id: 'd', text: 'A hook, a poem, and a citation' }
+        ],
+        answer: 'b',
+        hint: 'The paragraph-parts slide gives every sentence in the body a job. One sentence says what the whole paragraph is about. One brings in information from your sources. One connects that information back to the first sentence.',
+        solution: 'The three parts are the topic sentence, the evidence, and the explanation. The topic sentence covers everything in the paragraph. Evidence is facts from sources. The explanation links those facts to the topic sentence.'
+      },
+      {
+        excerpt: 'Paragraph A: The toucan is interesting because it lives in the tropical Americas and nests in a hole it does not dig. Toucans are tropical birds of the Americas. They nest in tree holes, including old woodpecker holes and natural cavities, and they do not dig their own. So a hole that is already there is part of how a toucan lives.\n\nParagraph B: The toucan is interesting because it nests in tree holes. The beak is light and made of keratin with air pockets, and the essay is due on Friday. Why do toucan beaks come in so many colors? People may affect the animal, and the presentation has a 3-minute limit.',
+        prompt: 'Which paragraph is clearer, and why?',
+        choices: [
+          { id: 'a', text: 'Paragraph B, because a stronger paragraph adds the due date, the beak, and a leftover question' },
+          { id: 'b', text: 'They are equal, because both paragraphs mention tree holes and a toucan' },
+          { id: 'c', text: 'Paragraph A, because the topic sentence covers the paragraph, and the other sentences stay on how the toucan lives' },
+          { id: 'd', text: 'Paragraph B, because extra topics mean the topic sentence does not have to cover them' }
+        ],
+        answer: 'c',
+        hint: 'A clear paragraph has one main idea. The topic sentence has to cover every other sentence. Cross out any sentence that leaves that idea, then see which paragraph still holds together.',
+        solution: 'Paragraph A is clearer. The topic sentence is about how the toucan lives, and the other sentences stay on that idea: the tropical Americas, tree holes it does not dig, and an explanation of why that hole matters. Paragraph B leaves the topic. The light beak, the Friday due date, the color question, people, and the time limit do not fit under a sentence about the nest.'
+      },
+      {
+        prompt: 'Evidence in a body paragraph is',
+        choices: [
+          { id: 'a', text: 'Facts from your sources' },
+          { id: 'b', text: 'Your opinion written in place of the source' },
+          { id: 'c', text: 'A question you still have about the animal' },
+          { id: 'd', text: 'The topic sentence copied again in the same words' }
+        ],
+        answer: 'a',
+        hint: 'This is the middle part of the body paragraph. It is not the sentence that states the point, and it is not the sentence that links the point to the fact. The slides say what kind of information it is, and where you get it.',
+        solution: 'Evidence is facts from your sources. It is not your opinion in place of the source, a question you still have, or a copy of the topic sentence.'
+      },
+      {
+        prompt: 'The explanation sentence should',
+        choices: [
+          { id: 'a', text: 'Add a new fact that the topic sentence never covers' },
+          { id: 'b', text: 'Link the evidence to the topic sentence, using the "So what?" test' },
+          { id: 'c', text: 'Save the new information for the conclusion instead' },
+          { id: 'd', text: 'Replace the source fact with a question the paragraph does not answer' }
+        ],
+        answer: 'b',
+        hint: 'You already have a point and a fact. This sentence has to connect them. The slides name a short test you can ask about that fact.',
+        solution: 'The explanation links the evidence to the topic sentence. Use the "So what?" test: say why the fact matters to the point of the paragraph. A new fact the topic sentence never covers, new information saved for the conclusion, or an unanswered question is not the explanation.'
+      },
+      {
+        prompt: 'Body paragraph 1 asks, "How does your animal live?" What belongs in it?',
+        choices: [
+          { id: 'a', text: 'What it eats, and what eats it' },
+          { id: 'b', text: 'Whether it is endangered, and whether it hurts humans' },
+          { id: 'c', text: 'Where it lives, and whether it lives alone or in a group' },
+          { id: 'd', text: 'A title slide and at least 4 pictures of the animal' }
+        ],
+        answer: 'c',
+        hint: 'Each body paragraph has its own question. This one is about the animal\'s life, not its food and not people. Two details belong under that question.',
+        solution: 'Body paragraph 1 is about how the animal lives: where it lives, and whether it lives alone or in a group. What it eats belongs in paragraph 2. Endangered status and harm to humans belong in paragraph 3. Pictures belong on the presentation.'
+      },
+      {
+        prompt: 'Which pair matches body paragraphs 2 and 3?',
+        choices: [
+          { id: 'a', text: 'Paragraph 2 is how the animal finds food: what it eats and what eats it. Paragraph 3 is how humans affect it: whether it is endangered and whether it hurts humans.' },
+          { id: 'b', text: 'Paragraph 2 is where it lives and whether it lives alone or in a group. Paragraph 3 repeats that same fact in new words.' },
+          { id: 'c', text: 'Paragraph 2 is whether it is endangered and whether it hurts humans. Paragraph 3 is what it eats and what eats it.' },
+          { id: 'd', text: 'Paragraph 2 restates the topic and summarizes the body. Paragraph 3 is the NoRedInk quick write.' }
+        ],
+        answer: 'a',
+        hint: 'Read the question in each paragraph\'s title. Paragraph 1 was about how the animal lives. Paragraph 2 and paragraph 3 are different questions. Match the details to the question, and do not swap them.',
+        solution: 'Body paragraph 2 answers "How does your animal find food?" with what it eats and what eats it. Body paragraph 3 answers "How do humans affect the animal?" with whether it is endangered and whether it hurts humans.'
+      },
+      {
+        prompt: 'The topic sentence stem for a body paragraph asks you to name',
+        choices: [
+          { id: 'a', text: 'Every source title, and no fact about how the animal lives, eats, or is affected by people' },
+          { id: 'b', text: 'A question you still have about the animal, in place of one important fact' },
+          { id: 'c', text: 'One fact that the rest of the paragraph is not going to mention' },
+          { id: 'd', text: 'The animal and one important fact about how it lives, how it eats, or how people affect it' }
+        ],
+        answer: 'd',
+        hint: 'The stem is the same shape for every body paragraph. It names the animal, then one fact. That fact has to be the kind of fact the paragraph is about.',
+        solution: 'The stem is: "The [animal] is interesting because it [one important fact about how it lives, eats, or is affected by people]." The fact should be the point the rest of the paragraph covers. The same stem works for all three body paragraphs.'
+      },
+      {
+        prompt: 'The conclusion is three sentences. Those sentences should',
+        choices: [
+          { id: 'a', text: 'Introduce three new facts that did not fit in the body paragraphs' },
+          { id: 'b', text: 'Restate the topic, summarize the body paragraphs, and leave a final thought, with no new information' },
+          { id: 'c', text: 'Repeat the daily prompt, then skip the body paragraphs entirely' },
+          { id: 'd', text: 'Copy the title slide, then ask the class a question you still have' }
+        ],
+        answer: 'b',
+        hint: 'Count three sentences, and give each one a job. One looks back at the topic. One looks back at the middle of the essay. One is for the reader at the end. The slides also name a kind of information this paragraph must not add.',
+        solution: 'Write three sentences: restate the topic, summarize the body paragraphs, and leave a final thought for the reader. Do not add new information.'
+      },
+      {
+        prompt: 'Which timeline matches the due dates?',
+        choices: [
+          { id: 'a', text: 'Presentations and the research notes are due Friday, Dec 11. The essay is officially due Thursday, Dec 17, with no penalty. The Classroom assignment has no due date. DMAC testing is Monday and Tuesday, Dec 14 and 15, and it takes the place of the essay.' },
+          { id: 'b', text: 'The essay is officially due Wednesday, Dec 16, for full points. Presentations and the research notes were due Friday, Dec 11. DMAC testing is Dec 14 and 15. A late essay has no penalty, and Thursday, Dec 17, is only a review.' },
+          { id: 'c', text: 'The essay is officially due Friday, Dec 11. Presentations start Monday and Tuesday, Dec 14 and 15, and the research notes are due then. The Research Essay in Classroom is due Dec 16. Dec 16 and 17 are the last days to turn the essay in, with a 10-point penalty, and those days are also DMAC testing with a review beforehand.' },
+          { id: 'd', text: 'The essay, the notes, and the presentation are all due Thursday, Dec 17. Friday, Dec 11, is only the daily prompt. The Classroom due date is Monday, Dec 14. There is no 10-point penalty, and DMAC testing is the week after the presentations.' }
+        ],
+        answer: 'c',
+        hint: 'Sort the days by job. Find the official essay deadline first. Then find the two days for speaking and for turning in the papers. The last chance to hand the essay in comes after that, and those days are not full credit.',
+        solution: 'Essays are officially due Friday, Dec 11. Presentations start Monday and Tuesday, Dec 14 and 15, and the research notes (the papers) are due then. The Research Essay assignment in Classroom is due Wednesday, Dec 16. Wednesday and Thursday, Dec 16 and 17, are the last days to turn the essay in, with a 10-point penalty. Those two days are also DMAC testing, with a review beforehand.'
+      },
+      {
+        prompt: 'The research animal presentation should include',
+        choices: [
+          { id: 'a', text: 'One slide with the whole essay pasted on it, no pictures of the animal, and no time limit' },
+          { id: 'b', text: 'A title slide that introduces the animal, at least 4 pictures, two slides with two facts, one question you still have, and a 3-minute limit' },
+          { id: 'c', text: 'A title slide only, four questions, no facts, and as much speaking time as you want' },
+          { id: 'd', text: 'At least 4 pictures of a different animal, new facts added in the conclusion, and no speaking' }
+        ],
+        answer: 'b',
+        hint: 'Count the pieces the slides ask for. There is an opening slide, a minimum number of pictures of this animal, slides that carry facts, one slide that is still a question, and a time limit for how you speak.',
+        solution: 'Use a title slide that introduces the animal, at least 4 pictures of the animal, two slides with two facts, and one slide with a question you still have. Present clearly to the class, with a 3-minute limit.'
+      }
+    ]
+  },
+  {
     id: 'rla-2026-11-30-quiz',
     lessonId: 'rla-2026-11-30',
     date: '2026-11-30',
