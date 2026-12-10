@@ -1,6 +1,6 @@
 {
   "_readme": "Update this file when new grades are posted. The page reads this file and builds the table and cards. Keep Math and Social Studies first; table and card order follows this list. cycle1, cycle2, and cycle3 are cycle averages; use null when a cycle has no grade yet. The page computes Overall as the average of the cycles that have grades, rounded to a whole number. assignments are Cycle 3 only. The page sorts them most recent first (same date keeps the order here). score X means excused and is not counted. End date with * when the portal had no due date. category is DG (daily grade) or A (assessment).",
-  "header": "Grades as of 12/07/2026",
+  "header": "Grades as of 12/10/2026",
   "courses": [
     {
       "name": "MATH - 6 ADV",
@@ -21,9 +21,11 @@
       "teacher": "Michael B. Connolly",
       "cycle1": 84,
       "cycle2": 77,
-      "cycle3": 80,
+      "cycle3": 73,
       "assignments": [
+        { "name": "America Story of Us World War II", "score": 100, "category": "DG", "date": "12/10" },
         { "name": "Geographic Features of Europe", "score": 100, "category": "DG", "date": "12/07" },
+        { "name": "Capitals of Europe", "score": "M", "category": "DG", "date": "12/03" },
         { "name": "South American Test Review", "score": 90, "category": "DG", "date": "11/19" },
         { "name": "South America Test", "score": 50, "category": "A", "date": "11/19" },
         { "name": "Ancient Greek Webquest", "score": 94, "category": "DG", "date": "11/19" },
