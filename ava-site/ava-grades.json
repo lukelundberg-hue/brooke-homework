@@ -1,6 +1,6 @@
 {
   "_readme": "Update this file when new grades are posted. The page reads this file and builds the table. Each course name opens that course's Cycle 3 assignments. Table order follows this list. cycle1, cycle2, and cycle3 are cycle averages; use null when a cycle has no grade yet. The page computes Overall as the average of the cycles that have grades, rounded to a whole number. assignments are Cycle 3 only. The page sorts them most recent first (same date keeps the order here). score X means excused and is not counted. A score string like 0.0/0 is ungraded and shows as — (not counted). A score string like 2.0/0 shows as +2 bonus. End date with * when the portal had no due date. category is DG (daily grade) or A (assessment).",
-  "header": "Grades as of 12/10/2026",
+  "header": "Grades as of 12/11/2026",
   "courses": [
     {
       "name": "P1 ROYALS DANCE",
@@ -38,6 +38,7 @@
       "assignments": [
         { "name": "Author's Purpose - Blooket", "score": 100, "category": "DG", "date": "12/11" },
         { "name": "Semester Exam Review", "score": 100, "category": "DG", "date": "12/11" },
+        { "name": "Jeopardy Review", "score": 100, "category": "DG", "date": "12/10" },
         { "name": "Listening Skills - Project", "score": 100, "category": "DG", "date": "12/01" },
         { "name": "Informational Paper Project", "score": 100, "category": "A", "date": "11/30" },
         { "name": "Project Prep", "score": 100, "category": "DG", "date": "11/19" },
@@ -54,7 +55,8 @@
       "cycle2": 96,
       "cycle3": 96,
       "assignments": [
-        { "name": "DNA Reading Assignment", "score": 100, "category": "DG", "date": "12/11" },
+        { "name": "DNA Reading Assignment", "score": 95, "category": "DG", "date": "12/11" },
+        { "name": "Midterm Review Participation", "score": 100, "category": "DG", "date": "12/11" },
         { "name": "Unit 5 Exam", "score": 89, "category": "A", "date": "12/10" },
         { "name": "Unit 5 Review", "score": 100, "category": "DG", "date": "12/03" },
         { "name": "Mitosis & Meiosis Task Cards", "score": 100, "category": "DG", "date": "11/30" },
@@ -116,8 +118,11 @@
       "teacher": "Kristen N. Banda",
       "cycle1": 96,
       "cycle2": 95,
-      "cycle3": 97,
+      "cycle3": 95,
       "assignments": [
+        { "name": "Blooket Activity: Centers of Triangles", "score": 67, "category": "DG", "date": "12/04" },
+        { "name": "Centers of Triangles Review Assessment", "score": 99, "category": "A", "date": "12/04" },
+        { "name": "HW4: Centroid and Orthocenter", "score": 95, "category": "DG", "date": "11/30" },
         { "name": "HW3: Circumcenter and Incenter", "score": 90, "category": "DG", "date": "11/20" },
         { "name": "HW2: Perpendicular Bisectors and Angle Bisectors", "score": 96, "category": "DG", "date": "11/17" },
         { "name": "HW1: Triangle Midsegments", "score": 100, "category": "DG", "date": "11/13" },
