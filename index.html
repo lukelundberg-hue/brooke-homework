@@ -1156,6 +1156,50 @@
     #sa-review-game .sg-play { width: 100%; }
     #sa-review-game .sg-hud { top: 0; }
   }
+
+  /* Christmas Break Plan */
+  .break-banner {
+    display: flex; align-items: center; gap: .85rem; margin: 0 0 1.1rem; padding: .95rem 1.05rem;
+    border-radius: 1rem; border: 2px solid #2a123c; color: #fff; text-decoration: none;
+    background: linear-gradient(120deg, #1f6f4a, #b3263a); box-shadow: 0 .35rem 0 #2a123c33;
+    min-height: 3.5rem;
+  }
+  .break-banner:hover { filter: brightness(1.06); }
+  .break-banner:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .break-banner .break-banner-icon { font-size: 1.9rem; line-height: 1; flex: 0 0 auto; }
+  .break-banner strong { display: block; font-size: 1.08rem; }
+  .break-banner span.break-banner-sub { display: block; font-size: .9rem; opacity: .95; }
+  .break-banner .break-banner-go { margin-left: auto; font-weight: 800; white-space: nowrap; flex: 0 0 auto; }
+  .plan-progress { margin: .2rem 0 1.1rem; padding: .85rem 1rem; border: 1px solid var(--line); border-radius: .85rem; background: #fff; }
+  .plan-progress strong { font-size: 1.05rem; }
+  .plan-progress progress { width: 100%; height: .9rem; margin-top: .45rem; accent-color: #1f6f4a; }
+  .plan-days { display: grid; gap: 1rem; }
+  .plan-day { border: 1px solid var(--line); border-radius: 1rem; background: #fff; padding: .95rem 1rem 1rem; }
+  .plan-day.is-done { border-color: #6eaa88; background: #f3fbf6; }
+  .plan-day-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem .75rem; }
+  .plan-day-head h3 { margin: 0; font-size: 1.15rem; }
+  .plan-day-head .plan-minutes { color: var(--muted); font-size: .9rem; font-weight: 700; }
+  .plan-day .plan-note { margin: .3rem 0 0; color: #7a4b12; font-size: .92rem; font-weight: 650; }
+  .plan-items { list-style: none; margin: .7rem 0 0; padding: 0; display: grid; gap: .55rem; }
+  .plan-item a {
+    display: flex; align-items: center; gap: .7rem; min-height: 3.25rem; padding: .6rem .75rem;
+    border: 1px solid #d9c3dc; border-radius: .75rem; color: var(--ink); text-decoration: none; background: #fdf8fc;
+  }
+  .plan-item a:hover { border-color: var(--accent); }
+  .plan-item a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .plan-item .plan-item-text { flex: 1; min-width: 0; }
+  .plan-item .plan-subject { display: block; font-size: .74rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  .plan-item .plan-title { display: block; font-weight: 700; overflow-wrap: anywhere; }
+  .plan-item .plan-score { display: block; font-size: .85rem; color: var(--muted); }
+  .plan-badge { flex: 0 0 auto; font-size: .8rem; font-weight: 800; padding: .25rem .55rem; border-radius: 999px; background: #eee3f0; color: #4a3d58; white-space: nowrap; }
+  .plan-badge.is-pass { background: #dff3e7; color: var(--correct); }
+  .plan-badge.is-retry { background: #fff1d6; color: #7a4b12; }
+  .plan-day.plan-bonus { border-style: dashed; background: #fffdf5; }
+  @media (max-width: 31rem) {
+    .break-banner { flex-wrap: wrap; }
+    .break-banner .break-banner-go { margin-left: 0; }
+    .plan-day { padding: .85rem .8rem .9rem; }
+  }
 </style>
 </head>
 <body>
@@ -1183,6 +1227,7 @@
     <p>Choose a subject and work through an assignment at your own pace.</p>
     <nav class="nav-links" aria-label="Subjects">
       <a href="#home">Home</a>
+      <a href="#break-plan">Break Plan</a>
       <a href="#math">Math</a>
       <a href="#social-studies">Social Studies</a>
       <a href="#rla">RLA</a>
@@ -1200,6 +1245,11 @@
       <h2 id="home-title" tabindex="-1">Choose a subject</h2>
       <p>Three courts are open. Grab a jersey, then start the assignment.</p>
     </div>
+    <a class="break-banner" href="#break-plan">
+      <span class="break-banner-icon" aria-hidden="true">🎄</span>
+      <span><strong>Christmas Break Plan</strong><span class="break-banner-sub" id="break-banner-sub">5 short days of practice, about 45 minutes each.</span></span>
+      <span class="break-banner-go">Open plan →</span>
+    </a>
     <div class="bracelet" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <div class="index-cards">
       <a class="index-card home-tile home-tile-math" href="#math">
@@ -1214,7 +1264,7 @@
         <div class="tile-copy">
           <div class="kicker"><span id="math-count">4 to do</span> · Free-Throw Era</div>
           <h3>Math</h3>
-          <p>Practice ratios, rates, fractions, decimals, and percents.</p>
+          <p>Practice ratios, percents, integers, and the Unit 5 review.</p>
           <p class="tagline">Line them up and take the shot.</p>
         </div>
       </a>
@@ -1230,7 +1280,7 @@
         <div class="tile-copy">
           <div class="kicker"><span id="social-count">2 to do</span> · Rally Era</div>
           <h3>Social Studies</h3>
-          <p>Practice the South America test, or play the review game.</p>
+          <p>Practice South America, Ancient Rome, and Europe.</p>
           <p class="tagline">Read the rally, then send it back.</p>
         </div>
       </a>
@@ -1251,6 +1301,18 @@
         </div>
       </a>
     </div>
+  </section>
+  <section id="break-plan" class="screen" hidden aria-labelledby="break-plan-title">
+    <div class="index-heading">
+      <div class="kicker">Dec 21 – Dec 27 · about 45 minutes a day</div>
+      <h2 id="break-plan-title" tabindex="-1">Christmas Break Plan</h2>
+      <p>Do one day at a time. Each practice counts as passed at 70% or higher, and it moves to Completed on its subject page. Christmas Day is off.</p>
+    </div>
+    <div class="plan-progress" aria-live="polite">
+      <strong id="plan-progress-text">0 of 10 passed</strong>
+      <progress id="plan-progress-bar" max="10" value="0" aria-label="Break Plan progress"></progress>
+    </div>
+    <div class="plan-days" id="plan-days"></div>
   </section>
   <section id="math" class="screen" hidden aria-labelledby="math-title">
     <div class="index-heading"><h2 id="math-title" tabindex="-1">Math</h2><p>Choose an assignment to begin or continue.</p></div>
@@ -3346,6 +3408,7 @@
   </form>
 </dialog>
 <script src="rla-weeks.js"></script>
+<script src="break-quizzes.js"></script>
 <script>
 (() => {
   'use strict';
@@ -4090,6 +4153,7 @@
     if (rlaCount && rlaActive) rlaCount.textContent = countPhrase(rlaActive.querySelectorAll('[data-assignment]').length);
     paintScores();
     paintPassNotes();
+    renderBreakPlan();
     paintSync();
     paintAllQuestions();
     showStorageNote();
@@ -5612,6 +5676,220 @@
     return section;
   }
 
+  function buildChoiceQuiz(quiz, opts) {
+    const questions = quiz.questions;
+    const section = document.createElement('section');
+    section.id = quiz.id;
+    section.className = 'screen rla-quiz';
+    section.hidden = true;
+    section.setAttribute('aria-labelledby', quiz.id + '-title');
+    const head = document.createElement('div');
+    head.className = 'index-heading';
+    const headKicker = document.createElement('div');
+    headKicker.className = 'kicker';
+    headKicker.textContent = opts.kicker;
+    const title = document.createElement('h2');
+    title.id = quiz.id + '-title';
+    title.tabIndex = -1;
+    title.textContent = quiz.title;
+    const back = document.createElement('a');
+    back.className = 'rla-back';
+    back.href = opts.backHref;
+    back.textContent = opts.backLabel;
+    const rules = document.createElement('p');
+    rules.textContent = 'Each question has two tries, and a correct answer counts on either try. A miss shows how to work it, then waits 2 minutes before the second try. Choices are mixed up, and they lock after Check.';
+    const headNote = document.createElement('p');
+    headNote.className = 'note';
+    headNote.textContent = opts.note || '';
+    head.append(headKicker, title, back, rules);
+    if (opts.note) head.append(headNote);
+
+    const progressBox = document.createElement('div');
+    progressBox.className = 'progress-box';
+    const meta = document.createElement('div');
+    meta.className = 'progress-meta';
+    meta.setAttribute('aria-live', 'polite');
+    const scoreStrong = document.createElement('strong');
+    scoreStrong.className = 'rla-score';
+    scoreStrong.textContent = '0 of ' + questions.length + ' correct';
+    const checkedSpan = document.createElement('span');
+    checkedSpan.className = 'rla-checked';
+    checkedSpan.textContent = '0 of ' + questions.length + ' checked';
+    meta.append(scoreStrong, checkedSpan);
+    const bar = document.createElement('progress');
+    bar.id = quiz.id + '-progress';
+    bar.max = String(questions.length);
+    bar.value = '0';
+    bar.setAttribute('aria-label', quiz.title + ' score');
+    progressBox.append(meta, bar);
+
+    const lesson = document.createElement('section');
+    lesson.className = 'lesson';
+    const sectionHead = document.createElement('div');
+    sectionHead.className = 'section-head';
+    const sectionHeadInner = document.createElement('div');
+    const lessonKicker = document.createElement('div');
+    lessonKicker.className = 'kicker';
+    lessonKicker.textContent = questions.length + ' questions';
+    const lessonTitle = document.createElement('h2');
+    lessonTitle.textContent = 'Quiz';
+    sectionHeadInner.append(lessonKicker, lessonTitle);
+    sectionHead.append(sectionHeadInner);
+    const lessonBody = document.createElement('div');
+    lessonBody.className = 'lesson-body';
+    const spec = {};
+    questions.forEach((question, qIndex) => {
+      const qid = 'q' + (qIndex + 1);
+      spec[qid] = { type: 'choice', answer: question.answer };
+      const block = document.createElement('div');
+      block.className = 'question';
+      block.dataset.rla = qid;
+      const h3 = document.createElement('h3');
+      h3.id = quiz.id + '-' + qid + '-title';
+      const number = document.createElement('span');
+      number.className = 'number';
+      number.textContent = String(qIndex + 1);
+      const prompt = document.createElement('span');
+      prompt.textContent = question.prompt;
+      h3.append(number, prompt);
+      block.append(h3);
+      if (question.excerpt) {
+        const excerpt = document.createElement('p');
+        excerpt.className = 'rla-excerpt';
+        excerpt.textContent = question.excerpt;
+        block.append(excerpt);
+      }
+      const options = document.createElement('div');
+      options.className = 'options';
+      options.setAttribute('role', 'radiogroup');
+      options.setAttribute('aria-labelledby', h3.id);
+      question.choices.forEach((choice, choiceIndex) => {
+        const label = document.createElement('label');
+        label.className = 'choice';
+        const input = document.createElement('input');
+        input.type = 'radio';
+        input.name = quiz.id + '-' + qid;
+        input.value = choice.id;
+        input.setAttribute('data-rla-single', '');
+        const letter = document.createElement('span');
+        letter.className = 'letter';
+        letter.textContent = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[choiceIndex] || '';
+        const text = document.createElement('span');
+        text.className = 'choice-text';
+        text.textContent = choice.text;
+        label.append(input, letter, text);
+        options.append(label);
+      });
+      const actions = document.createElement('div');
+      actions.className = 'rla-actions';
+      const check = document.createElement('button');
+      check.type = 'button';
+      check.className = 'primary';
+      check.setAttribute('data-rla-check', qid);
+      check.textContent = 'Check';
+      actions.append(check);
+      const feedback = document.createElement('p');
+      feedback.className = 'feedback';
+      feedback.id = quiz.id + '-' + qid + '-feedback';
+      feedback.setAttribute('role', 'status');
+      const hint = document.createElement('p');
+      hint.className = 'rla-hint';
+      hint.hidden = true;
+      hint.textContent = question.hint;
+      const solution = document.createElement('div');
+      solution.className = 'model-answer rla-solution';
+      solution.hidden = true;
+      const solutionTitle = document.createElement('h3');
+      solutionTitle.textContent = 'Solution';
+      const solutionText = document.createElement('p');
+      solutionText.textContent = question.solution;
+      solution.append(solutionTitle, solutionText);
+      block.append(options, actions, feedback, hint, solution);
+      lessonBody.append(block);
+    });
+    lesson.append(sectionHead, lessonBody);
+
+    const tools = document.createElement('div');
+    tools.className = 'rla-tools';
+    const retry = document.createElement('button');
+    retry.type = 'button';
+    retry.className = 'plain';
+    retry.id = quiz.id + '-retry';
+    retry.textContent = 'Retry missed questions';
+    const restart = document.createElement('button');
+    restart.type = 'button';
+    restart.className = 'plain';
+    restart.id = quiz.id + '-restart';
+    restart.textContent = 'Start over';
+    tools.append(retry, restart);
+    const endNote = document.createElement('p');
+    endNote.className = 'note';
+    endNote.id = quiz.id + '-end-note';
+    endNote.setAttribute('role', 'status');
+    const practicePass = document.createElement('p');
+    practicePass.className = 'pass-note';
+    practicePass.dataset.passFor = quiz.id;
+    practicePass.dataset.passKind = 'practice';
+    practicePass.hidden = true;
+    section.append(head, progressBox, lesson, tools, endNote, practicePass);
+    opts.mount.append(section);
+
+    const dialog = document.createElement('dialog');
+    dialog.id = quiz.id + '-reset';
+    dialog.setAttribute('aria-labelledby', quiz.id + '-reset-title');
+    const dialogTop = document.createElement('div');
+    dialogTop.className = 'dialog-top';
+    const dialogTitle = document.createElement('h2');
+    dialogTitle.className = 'dialog-title';
+    dialogTitle.id = quiz.id + '-reset-title';
+    dialogTitle.textContent = 'Start this quiz over?';
+    dialogTop.append(dialogTitle);
+    const dialogBody = document.createElement('div');
+    dialogBody.className = 'dialog-body';
+    const dialogCopy = document.createElement('p');
+    dialogCopy.textContent = opts.dialogCopy;
+    dialogBody.append(dialogCopy);
+    const form = document.createElement('form');
+    form.method = 'dialog';
+    form.className = 'dialog-actions';
+    const keep = document.createElement('button');
+    keep.className = 'plain';
+    keep.value = 'cancel';
+    keep.autofocus = true;
+    keep.textContent = 'Keep my answers';
+    const resetBtn = document.createElement('button');
+    resetBtn.className = 'primary';
+    resetBtn.value = 'reset';
+    resetBtn.textContent = 'Start over';
+    form.append(keep, resetBtn);
+    dialog.append(dialogTop, dialogBody, form);
+    document.body.append(dialog);
+
+    gradedQuizzes.push(createGradedQuiz({
+      itemId: quiz.id,
+      stateKey: quiz.id,
+      rootId: quiz.id,
+      qAttr: 'rla',
+      singleSelector: 'input[data-rla-single]',
+      fieldSelector: '[data-rla-field]',
+      fieldData: 'rlaField',
+      checkSelector: '[data-rla-check]',
+      checkData: 'rlaCheck',
+      revealSelector: '[data-rla-reveal]',
+      hintClass: 'rla-hint',
+      solutionClass: 'rla-solution',
+      scoreClass: 'rla-score',
+      checkedClass: 'rla-checked',
+      progressId: quiz.id + '-progress',
+      noteId: quiz.id + '-end-note',
+      retrySelector: '#' + quiz.id + '-retry',
+      restartSelector: '#' + quiz.id + '-restart',
+      resetDialogId: quiz.id + '-reset',
+      titleId: quiz.id + '-title',
+      spec
+    }));
+  }
+
   function mountRlaWeeks() {
     const active = document.getElementById('rla-active');
     const mount = document.getElementById('rla-mount');
@@ -5653,219 +5931,176 @@
       mount.append(renderRlaLesson(week, reminderText));
       rlaScreenIds.add(week.lessonId);
 
-      const section = document.createElement('section');
-      section.id = week.id;
-      section.className = 'screen rla-quiz';
-      section.hidden = true;
-      section.setAttribute('aria-labelledby', week.id + '-title');
-      const head = document.createElement('div');
-      head.className = 'index-heading';
-      const headKicker = document.createElement('div');
-      headKicker.className = 'kicker';
-      headKicker.textContent = cardKicker.textContent;
-      const title = document.createElement('h2');
-      title.id = week.id + '-title';
-      title.tabIndex = -1;
-      title.textContent = week.title;
-      const back = document.createElement('a');
-      back.className = 'rla-back';
-      back.href = '#' + week.lessonId;
-      back.textContent = 'Back to the lesson';
-      const rules = document.createElement('p');
-      rules.textContent = 'Each question has two tries, and a correct answer counts on either try. A miss shows how to work it, then waits 2 minutes before the second try. Choices are mixed up, and they lock after Check.';
-      const headNote = document.createElement('p');
-      headNote.className = 'note';
-      headNote.textContent = reminderText;
-      head.append(headKicker, title, back, rules, headNote);
-
-      const progressBox = document.createElement('div');
-      progressBox.className = 'progress-box';
-      const meta = document.createElement('div');
-      meta.className = 'progress-meta';
-      meta.setAttribute('aria-live', 'polite');
-      const scoreStrong = document.createElement('strong');
-      scoreStrong.className = 'rla-score';
-      scoreStrong.textContent = '0 of ' + questions.length + ' correct';
-      const checkedSpan = document.createElement('span');
-      checkedSpan.className = 'rla-checked';
-      checkedSpan.textContent = '0 of ' + questions.length + ' checked';
-      meta.append(scoreStrong, checkedSpan);
-      const bar = document.createElement('progress');
-      bar.id = week.id + '-progress';
-      bar.max = String(questions.length);
-      bar.value = '0';
-      bar.setAttribute('aria-label', week.title + ' score');
-      progressBox.append(meta, bar);
-
-      const lesson = document.createElement('section');
-      lesson.className = 'lesson';
-      const sectionHead = document.createElement('div');
-      sectionHead.className = 'section-head';
-      const sectionHeadInner = document.createElement('div');
-      const lessonKicker = document.createElement('div');
-      lessonKicker.className = 'kicker';
-      lessonKicker.textContent = questions.length + ' questions';
-      const lessonTitle = document.createElement('h2');
-      lessonTitle.textContent = 'Quiz';
-      sectionHeadInner.append(lessonKicker, lessonTitle);
-      sectionHead.append(sectionHeadInner);
-      const lessonBody = document.createElement('div');
-      lessonBody.className = 'lesson-body';
-      const spec = {};
-      questions.forEach((question, qIndex) => {
-        const qid = 'q' + (qIndex + 1);
-        spec[qid] = { type: 'choice', answer: question.answer };
-        const block = document.createElement('div');
-        block.className = 'question';
-        block.dataset.rla = qid;
-        const h3 = document.createElement('h3');
-        h3.id = week.id + '-' + qid + '-title';
-        const number = document.createElement('span');
-        number.className = 'number';
-        number.textContent = String(qIndex + 1);
-        const prompt = document.createElement('span');
-        prompt.textContent = question.prompt;
-        h3.append(number, prompt);
-        block.append(h3);
-        if (question.excerpt) {
-          const excerpt = document.createElement('p');
-          excerpt.className = 'rla-excerpt';
-          excerpt.textContent = question.excerpt;
-          block.append(excerpt);
-        }
-        const options = document.createElement('div');
-        options.className = 'options';
-        options.setAttribute('role', 'radiogroup');
-        options.setAttribute('aria-labelledby', h3.id);
-        question.choices.forEach((choice, choiceIndex) => {
-          const label = document.createElement('label');
-          label.className = 'choice';
-          const input = document.createElement('input');
-          input.type = 'radio';
-          input.name = week.id + '-' + qid;
-          input.value = choice.id;
-          input.setAttribute('data-rla-single', '');
-          const letter = document.createElement('span');
-          letter.className = 'letter';
-          letter.textContent = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[choiceIndex] || '';
-          const text = document.createElement('span');
-          text.className = 'choice-text';
-          text.textContent = choice.text;
-          label.append(input, letter, text);
-          options.append(label);
-        });
-        const actions = document.createElement('div');
-        actions.className = 'rla-actions';
-        const check = document.createElement('button');
-        check.type = 'button';
-        check.className = 'primary';
-        check.setAttribute('data-rla-check', qid);
-        check.textContent = 'Check';
-        actions.append(check);
-        const feedback = document.createElement('p');
-        feedback.className = 'feedback';
-        feedback.id = week.id + '-' + qid + '-feedback';
-        feedback.setAttribute('role', 'status');
-        const hint = document.createElement('p');
-        hint.className = 'rla-hint';
-        hint.hidden = true;
-        hint.textContent = question.hint;
-        const solution = document.createElement('div');
-        solution.className = 'model-answer rla-solution';
-        solution.hidden = true;
-        const solutionTitle = document.createElement('h3');
-        solutionTitle.textContent = 'Solution';
-        const solutionText = document.createElement('p');
-        solutionText.textContent = question.solution;
-        solution.append(solutionTitle, solutionText);
-        block.append(options, actions, feedback, hint, solution);
-        lessonBody.append(block);
-      });
-      lesson.append(sectionHead, lessonBody);
-
-      const tools = document.createElement('div');
-      tools.className = 'rla-tools';
-      const retry = document.createElement('button');
-      retry.type = 'button';
-      retry.className = 'plain';
-      retry.id = week.id + '-retry';
-      retry.textContent = 'Retry missed questions';
-      const restart = document.createElement('button');
-      restart.type = 'button';
-      restart.className = 'plain';
-      restart.id = week.id + '-restart';
-      restart.textContent = 'Start over';
-      tools.append(retry, restart);
-      const endNote = document.createElement('p');
-      endNote.className = 'note';
-      endNote.id = week.id + '-end-note';
-      endNote.setAttribute('role', 'status');
-      const practicePass = document.createElement('p');
-      practicePass.className = 'pass-note';
-      practicePass.dataset.passFor = week.id;
-      practicePass.dataset.passKind = 'practice';
-      practicePass.hidden = true;
-      section.append(head, progressBox, lesson, tools, endNote, practicePass);
-      mount.append(section);
-
-      const dialog = document.createElement('dialog');
-      dialog.id = week.id + '-reset';
-      dialog.setAttribute('aria-labelledby', week.id + '-reset-title');
-      const dialogTop = document.createElement('div');
-      dialogTop.className = 'dialog-top';
-      const dialogTitle = document.createElement('h2');
-      dialogTitle.className = 'dialog-title';
-      dialogTitle.id = week.id + '-reset-title';
-      dialogTitle.textContent = 'Start this quiz over?';
-      dialogTop.append(dialogTitle);
-      const dialogBody = document.createElement('div');
-      dialogBody.className = 'dialog-body';
-      const dialogCopy = document.createElement('p');
-      dialogCopy.textContent = 'This clears answers for this RLA quiz only. Your other assignments stay as they are.';
-      dialogBody.append(dialogCopy);
-      const form = document.createElement('form');
-      form.method = 'dialog';
-      form.className = 'dialog-actions';
-      const keep = document.createElement('button');
-      keep.className = 'plain';
-      keep.value = 'cancel';
-      keep.autofocus = true;
-      keep.textContent = 'Keep my answers';
-      const resetBtn = document.createElement('button');
-      resetBtn.className = 'primary';
-      resetBtn.value = 'reset';
-      resetBtn.textContent = 'Start over';
-      form.append(keep, resetBtn);
-      dialog.append(dialogTop, dialogBody, form);
-      document.body.append(dialog);
-
       rlaScreenIds.add(week.id);
-      gradedQuizzes.push(createGradedQuiz({
-        itemId: week.id,
-        stateKey: week.id,
-        rootId: week.id,
-        qAttr: 'rla',
-        singleSelector: 'input[data-rla-single]',
-        fieldSelector: '[data-rla-field]',
-        fieldData: 'rlaField',
-        checkSelector: '[data-rla-check]',
-        checkData: 'rlaCheck',
-        revealSelector: '[data-rla-reveal]',
-        hintClass: 'rla-hint',
-        solutionClass: 'rla-solution',
-        scoreClass: 'rla-score',
-        checkedClass: 'rla-checked',
-        progressId: week.id + '-progress',
-        noteId: week.id + '-end-note',
-        retrySelector: '#' + week.id + '-retry',
-        restartSelector: '#' + week.id + '-restart',
-        resetDialogId: week.id + '-reset',
-        titleId: week.id + '-title',
-        spec
-      }));
+      buildChoiceQuiz(week, {
+        mount,
+        kicker: cardKicker.textContent,
+        backHref: '#' + week.lessonId,
+        backLabel: 'Back to the lesson',
+        note: reminderText,
+        dialogCopy: 'This clears answers for this RLA quiz only. Your other assignments stay as they are.'
+      });
     });
   }
   mountRlaWeeks();
+
+  const breakScreenSubjects = new Map();
+  const BREAK_SUBJECT_ROUTES = { math: 'math', social: 'social-studies', rla: 'rla' };
+
+  function breakQuizOk(quiz) {
+    if (!quiz || typeof quiz.id !== 'string' || !ITEM_ID.test(quiz.id)) return false;
+    if (!BREAK_SUBJECT_ROUTES[quiz.subject]) return false;
+    if (document.getElementById(quiz.id)) return false;
+    if (!Array.isArray(quiz.questions) || !quiz.questions.length) return false;
+    return quiz.questions.every(question => {
+      if (!question || typeof question.prompt !== 'string' || !question.prompt.trim()) return false;
+      if (!Array.isArray(question.choices) || question.choices.length < 2) return false;
+      const ids = question.choices.map(choice => choice && choice.id);
+      if (new Set(ids).size !== ids.length) return false;
+      if (!ids.includes(question.answer)) return false;
+      return typeof question.hint === 'string' && question.hint.trim()
+        && typeof question.solution === 'string' && question.solution.trim();
+    });
+  }
+
+  function mountBreakQuizzes() {
+    const mount = document.getElementById('rla-mount');
+    if (!mount || !Array.isArray(window.BREAK_QUIZZES)) return;
+    window.BREAK_QUIZZES.filter(breakQuizOk).forEach(quiz => {
+      const route = BREAK_SUBJECT_ROUTES[quiz.subject];
+      const active = document.getElementById(quiz.subject + '-active');
+      if (!active) return;
+      const card = document.createElement('article');
+      card.className = 'index-card assignment-card';
+      card.dataset.assignment = quiz.id;
+      card.dataset.subject = quiz.subject;
+      card.dataset.order = String(typeof quiz.order === 'number' ? quiz.order : 0);
+      const link = document.createElement('a');
+      link.href = '#' + quiz.id;
+      const kicker = document.createElement('div');
+      kicker.className = 'kicker';
+      kicker.textContent = quiz.kicker;
+      const title = document.createElement('h3');
+      title.textContent = quiz.title;
+      const blurb = document.createElement('p');
+      blurb.textContent = quiz.blurb || '';
+      const cardScore = document.createElement('p');
+      cardScore.className = 'card-score';
+      cardScore.dataset.scoreFor = quiz.id;
+      cardScore.hidden = true;
+      const cardPass = document.createElement('p');
+      cardPass.className = 'pass-note';
+      cardPass.dataset.passFor = quiz.id;
+      cardPass.dataset.passKind = 'card';
+      cardPass.hidden = true;
+      link.append(kicker, title, blurb, cardScore, cardPass);
+      card.append(link);
+      active.append(card);
+      buildChoiceQuiz(quiz, {
+        mount,
+        kicker: quiz.kicker,
+        backHref: '#' + route,
+        backLabel: 'Back to ' + (route === 'social-studies' ? 'Social Studies' : route === 'rla' ? 'RLA' : 'Math'),
+        note: quiz.subject === 'rla' ? 'Use your journal notes from the slides. Take notes by hand, not on this page.' : '',
+        dialogCopy: 'This clears answers for this practice only. Your other assignments stay as they are.'
+      });
+      breakScreenSubjects.set(quiz.id, route);
+    });
+  }
+  mountBreakQuizzes();
+
+  function breakPlanItems(plan) {
+    const ids = [];
+    plan.days.forEach(day => day.items.forEach(id => ids.push(id)));
+    return ids;
+  }
+
+  function renderBreakPlan() {
+    const plan = window.BREAK_PLAN;
+    const box = document.getElementById('plan-days');
+    if (!plan || !box || !Array.isArray(plan.days)) return;
+    const labels = plan.labels || {};
+    const required = breakPlanItems(plan);
+    const passedCount = required.filter(id => completion.isCompleted(id)).length;
+    const progressText = document.getElementById('plan-progress-text');
+    const progressBar = document.getElementById('plan-progress-bar');
+    if (progressText) progressText.textContent = passedCount + ' of ' + required.length + ' passed' + (passedCount === required.length ? ' · Break Plan complete!' : '');
+    if (progressBar) { progressBar.max = String(required.length); progressBar.value = String(passedCount); }
+    const bannerSub = document.getElementById('break-banner-sub');
+    if (bannerSub) bannerSub.textContent = passedCount + ' of ' + required.length + ' passed · 5 short days, about 45 minutes each.';
+
+    function itemRow(id) {
+      const info = labels[id] || { subject: '', title: id };
+      const li = document.createElement('li');
+      li.className = 'plan-item';
+      const a = document.createElement('a');
+      a.href = '#' + id;
+      const text = document.createElement('span');
+      text.className = 'plan-item-text';
+      const subject = document.createElement('span');
+      subject.className = 'plan-subject';
+      subject.textContent = info.subject;
+      const title = document.createElement('span');
+      title.className = 'plan-title';
+      title.textContent = info.title;
+      text.append(subject, title);
+      const score = completion.scoreFor(id);
+      const best = score && score.bestScore;
+      const passed = completion.isCompleted(id);
+      if (best) {
+        const line = document.createElement('span');
+        line.className = 'plan-score';
+        line.textContent = 'Best score: ' + best.percent + '%';
+        text.append(line);
+      }
+      const badge = document.createElement('span');
+      badge.className = 'plan-badge';
+      if (passed) { badge.classList.add('is-pass'); badge.textContent = '✓ Passed'; }
+      else if (best) { badge.classList.add('is-retry'); badge.textContent = 'Keep going'; }
+      else { badge.textContent = 'Start'; }
+      a.append(text, badge);
+      li.append(a);
+      return { li, passed };
+    }
+
+    function dayCard(day, extraClass) {
+      const card = document.createElement('article');
+      card.className = 'plan-day' + (extraClass ? ' ' + extraClass : '');
+      const head = document.createElement('div');
+      head.className = 'plan-day-head';
+      const h3 = document.createElement('h3');
+      h3.textContent = day.label;
+      head.append(h3);
+      if (day.minutes) {
+        const minutes = document.createElement('span');
+        minutes.className = 'plan-minutes';
+        minutes.textContent = day.minutes;
+        head.append(minutes);
+      }
+      card.append(head);
+      if (day.note) {
+        const note = document.createElement('p');
+        note.className = 'plan-note';
+        note.textContent = day.note;
+        card.append(note);
+      }
+      const list = document.createElement('ul');
+      list.className = 'plan-items';
+      let all = true;
+      day.items.forEach(id => {
+        const row = itemRow(id);
+        if (!row.passed) all = false;
+        list.append(row.li);
+      });
+      if (all && !extraClass) card.classList.add('is-done');
+      card.append(list);
+      return card;
+    }
+
+    box.replaceChildren();
+    plan.days.forEach(day => box.append(dayCard(day, '')));
+    if (plan.bonus && Array.isArray(plan.bonus.items)) box.append(dayCard(plan.bonus, 'plan-bonus'));
+  }
 
   const screens = [...document.querySelectorAll('.screen')];
   const navLinks = [...document.querySelectorAll('.nav-links a')];
@@ -5877,7 +6112,7 @@
     const mathScreen = known === 'ratios-rates' || known === 'fractions-decimals-percents';
     const socialScreen = known === 'sa-practice-test' || known === 'sa-review-game';
     const rlaScreen = rlaScreenIds.has(known);
-    const subject = rlaScreen ? 'rla' : socialScreen ? 'social-studies' : mathScreen ? 'math' : known;
+    const subject = breakScreenSubjects.has(known) ? breakScreenSubjects.get(known) : rlaScreen ? 'rla' : socialScreen ? 'social-studies' : mathScreen ? 'math' : known;
     screens.forEach(item => { item.hidden = item.id !== known; });
     navLinks.forEach(link => {
       if (link.hash === '#' + subject) link.setAttribute('aria-current', 'page');

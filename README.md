@@ -10,6 +10,12 @@ RLA is 6th grade Advanced RLA with Mr. Frazier. Each week is a lesson page in th
 
 Pushes to `main` publish this folder with GitHub Pages.
 
+## Christmas Break Plan
+
+The Break Plan screen (#break-plan) lists five work days (Dec 21, 22, 23, 26, and 27) with two practices each, plus an optional bonus for Dec 19–20. Its cards show live scores and a Passed badge from the same synced records, and a counter of how many of the 10 are passed.
+
+The five break quizzes and the plan live in break-quizzes.js. Each quiz object has an id, a subject (math, social, or rla), and questions in the same format as the RLA weeks. The page adds a card to that subject's list and builds the quiz with the same check, hint, 2-minute wait, and 70% rules.
+
 ## Scores and completed practices
 
 A practice moves into the Completed section when every question is finished and the score is at least 70%. That cutoff is `PASS_PERCENT` in `index.html`. Each question has two scored tries. A correct answer on the first or the second try counts the same. The choices are shuffled, and they lock after Check.
