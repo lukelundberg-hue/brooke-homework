@@ -1,6 +1,6 @@
 {
   "_readme": "Update this file when new grades are posted. The page reads this file and builds the table and cards. Keep Math and Social Studies first; table and card order follows this list. cycle1, cycle2, and cycle3 are cycle averages; use null when a cycle has no grade yet. The page computes Overall as the average of the cycles that have grades, rounded to a whole number. assignments are Cycle 3 only. The page sorts them most recent first (same date keeps the order here). score X means excused and is not counted. End date with * when the portal had no due date. category is DG (daily grade) or A (assessment).",
-  "header": "Grades as of 12/17/2026",
+  "header": "Grades as of 12/18/2026",
   "courses": [
     {
       "name": "MATH - 6 ADV",
@@ -48,13 +48,16 @@
       "teacher": "Aidan C. Frazier",
       "cycle1": 77,
       "cycle2": 76,
-      "cycle3": 74,
+      "cycle3": 76,
       "assignments": [
         { "name": "Journal Check 17", "score": 68, "category": "DG", "date": "12/18" },
         { "name": "Chromebook Upkeep", "score": 85, "category": "DG", "date": "12/18" },
+        { "name": "Research Project Culmination", "score": 80, "category": "A", "date": "12/18" },
         { "name": "Unit 3 Test", "score": 55, "category": "A", "date": "12/17" },
+        { "name": "Research Presentation", "score": 100, "category": "DG", "date": "12/17" },
         { "name": "Research Notes", "score": 70, "category": "DG", "date": "12/16" },
         { "name": "Journal Check 16", "score": 68, "category": "DG", "date": "12/11" },
+        { "name": "Research Essay", "score": 70, "category": "DG", "date": "12/11" },
         { "name": "Journal Check 15", "score": 68, "category": "DG", "date": "12/04" },
         { "name": "Journal Check 14", "score": 63, "category": "DG", "date": "11/20" },
         { "name": "Research Question Composition", "score": 100, "category": "DG", "date": "11/20" },
@@ -128,6 +131,10 @@
       "cycle2": 100,
       "cycle3": 100,
       "assignments": [
+        { "name": "Status Q", "score": 100, "category": "DG", "date": "12/18*" },
+        { "name": "Auditions", "score": 100, "category": "DG", "date": "12/18*" },
+        { "name": "Full Run", "score": 100, "category": "A", "date": "12/18*" },
+        { "name": "Dance", "score": 100, "category": "DG", "date": "12/18*" },
         { "name": "Voice", "score": 100, "category": "DG", "date": "12/03*" },
         { "name": "Diction", "score": 100, "category": "DG", "date": "12/03*" },
         { "name": "Rehearsal Day", "score": 100, "category": "DG", "date": "12/03*" },
@@ -145,6 +152,11 @@
       "cycle2": 100,
       "cycle3": 100,
       "assignments": [
+        { "name": "The Best Christmas Pagent Ever Read d", "score": 100, "category": "A", "date": "12/18*" },
+        { "name": "BCPE Day 2", "score": 100, "category": "DG", "date": "12/18*" },
+        { "name": "BCPE group evaluation", "score": 100, "category": "DG", "date": "12/18*" },
+        { "name": "Viewing", "score": 100, "category": "DG", "date": "12/18*" },
+        { "name": "Holiday KO", "score": 100, "category": "DG", "date": "12/18*" },
         { "name": "Poem Performance Day 1", "score": 100, "category": "DG", "date": "12/03*" },
         { "name": "Poem Performance Day 2 (non rehearsal)", "score": 100, "category": "A", "date": "12/03*" },
         { "name": "Poem Memorization", "score": 100, "category": "DG", "date": "12/03*" },
