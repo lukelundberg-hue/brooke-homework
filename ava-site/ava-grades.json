@@ -1,6 +1,6 @@
 {
   "_readme": "Update this file when new grades are posted. The page reads this file and builds the table. Each course name opens that course's Cycle 3 assignments. Table order follows this list. cycle1, cycle2, and cycle3 are cycle averages; use null when a cycle has no grade yet. The page computes Overall as the average of the cycles that have grades, rounded to a whole number. assignments are Cycle 3 only. The page sorts them most recent first (same date keeps the order here). score X means excused and is not counted. A score string like 0.0/0 is ungraded and shows as — (not counted). A score string like 2.0/0 shows as +2 bonus. End date with * when the portal had no due date. category is DG (daily grade) or A (assessment).",
-  "header": "Grades as of 12/17/2026",
+  "header": "Grades as of 12/21/2026",
   "courses": [
     {
       "name": "P1 ROYALS DANCE",
@@ -127,8 +127,16 @@
       "teacher": "DARI BRADSHAW",
       "cycle1": 94,
       "cycle2": 92,
-      "cycle3": 87,
+      "cycle3": 86,
       "assignments": [
+        { "name": "assignment 1", "score": 90, "category": "DG", "date": "12/21*" },
+        { "name": "assignment 7", "score": 86, "category": "DG", "date": "12/21*" },
+        { "name": "assignment 8", "score": 90, "category": "DG", "date": "12/21*" },
+        { "name": "assignment 9", "score": 80, "category": "DG", "date": "12/21*" },
+        { "name": "assignment 10", "score": 80, "category": "DG", "date": "12/21*" },
+        { "name": "assignment 11", "score": 80, "category": "DG", "date": "12/21*" },
+        { "name": "assignment 12", "score": 90, "category": "DG", "date": "12/21*" },
+        { "name": "Test 2", "score": 85, "category": "A", "date": "12/21*" },
         { "name": "assignment 2", "score": 90, "category": "DG", "date": "11/17*" },
         { "name": "assignment 3", "score": 80, "category": "DG", "date": "11/17*" },
         { "name": "assignment 4", "score": 100, "category": "DG", "date": "11/17*" },
