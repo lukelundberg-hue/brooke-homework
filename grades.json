@@ -1,6 +1,6 @@
 {
   "_readme": "Update this file when new grades are posted. The page reads this file and builds the table and cards. Keep Math and Social Studies first; table and card order follows this list. cycle1, cycle2, and cycle3 are cycle averages; use null when a cycle has no grade yet. The page computes Overall as the average of the cycles that have grades, rounded to a whole number. assignments are Cycle 3 only. The page sorts them most recent first (same date keeps the order here). score X means excused and is not counted. End date with * when the portal had no due date. category is DG (daily grade) or A (assessment).",
-  "header": "Grades as of 12/18/2026",
+  "header": "Grades as of 12/23/2026",
   "courses": [
     {
       "name": "MATH - 6 ADV",
@@ -175,6 +175,7 @@
       "cycle3": 97,
       "assignments": [
         { "name": "Attendance & Participation: Week 18", "score": 100, "category": "DG", "date": "12/18" },
+        { "name": "SEMESTER FINAL", "score": 100, "category": "A", "date": "12/16" },
         { "name": "Rhythm & Clapping: #6", "score": 100, "category": "DG", "date": "12/14" },
         { "name": "Attendance & Participation: Week 17", "score": 100, "category": "DG", "date": "12/11" },
         { "name": "CHRISTMAS XTRAVAGANZA", "score": 100, "category": "A", "date": "12/11" },
