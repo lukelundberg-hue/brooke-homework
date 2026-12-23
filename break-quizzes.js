@@ -309,8 +309,13 @@
       { date: '2026-12-21', label: 'Mon, Dec 21', note: 'Volleyball is 1–3 PM, so work in the morning or evening.', minutes: '40–50 min', items: ['ratios-rates', 'sa-review-game'] },
       { date: '2026-12-22', label: 'Tue, Dec 22', note: '', minutes: '40–50 min', items: ['math-unit5-review', 'rla-2026-11-30-quiz'] },
       { date: '2026-12-23', label: 'Wed, Dec 23', note: 'Finish before 6 PM.', minutes: '45–55 min', items: ['sa-practice-test', 'rla-2026-12-07-quiz'] },
+      { date: '2026-12-24', label: 'Thu, Dec 24', note: 'Christmas Eve. A shorter set, about 30–40 minutes.', minutes: '30–40 min', items: ['wd-m-1224', 'wd-s-1224', 'wd-r-1224'] },
       { date: '2026-12-26', label: 'Sat, Dec 26', note: '', minutes: '45–55 min', items: ['math-integers-m3', 'ss-ancient-rome'] },
-      { date: '2026-12-27', label: 'Sun, Dec 27', note: '', minutes: '45–55 min', items: ['ss-europe-geography', 'rla-unit3-review'] }
+      { date: '2026-12-27', label: 'Sun, Dec 27', note: '', minutes: '45–55 min', items: ['ss-europe-geography', 'rla-unit3-review'] },
+      { date: '2026-12-28', label: 'Mon, Dec 28', note: '', minutes: '40–50 min', items: ['wd-m-1228', 'wd-s-1228', 'wd-r-1228'] },
+      { date: '2026-12-29', label: 'Tue, Dec 29', note: '', minutes: '40–50 min', items: ['wd-m-1229', 'wd-s-1229', 'wd-r-1229'] },
+      { date: '2026-12-30', label: 'Wed, Dec 30', note: '', minutes: '40–50 min', items: ['wd-m-1230', 'wd-s-1230', 'wd-r-1230'] },
+      { date: '2026-12-31', label: 'Thu, Dec 31', note: 'New Year’s Eve. New Year’s Day is off.', minutes: '40–50 min', items: ['wd-m-1231', 'wd-s-1231', 'wd-r-1231'] }
     ],
     bonus: { label: 'Bonus: Sat–Sun, Dec 19–20', note: 'Optional head start if you want it.', items: ['fractions-decimals-percents'] },
     labels: {
@@ -324,7 +329,22 @@
       'ss-ancient-rome': { subject: 'Social Studies', title: 'Ancient Rome Practice' },
       'ss-europe-geography': { subject: 'Social Studies', title: 'Europe Geography & Capitals' },
       'rla-unit3-review': { subject: 'RLA', title: 'Unit 3 Test Review' },
-      'fractions-decimals-percents': { subject: 'Math', title: 'Fractions, Decimals & Percents' }
+      'fractions-decimals-percents': { subject: 'Math', title: 'Fractions, Decimals & Percents' },
+      'wd-m-1224': { subject: 'Math', title: 'Percents, Fractions & Decimals' },
+      'wd-s-1224': { subject: 'Social Studies', title: 'Ancient Rome: Republic & Daily Life' },
+      'wd-r-1224': { subject: 'RLA', title: 'Informational Text Features' },
+      'wd-m-1228': { subject: 'Math', title: 'Negatives, Opposites & Absolute Value' },
+      'wd-s-1228': { subject: 'Social Studies', title: 'Ancient Rome: Army & Empire' },
+      'wd-r-1228': { subject: 'RLA', title: 'Summary vs. Paraphrase Practice' },
+      'wd-m-1229': { subject: 'Math', title: 'Adding & Subtracting Integers' },
+      'wd-s-1229': { subject: 'Social Studies', title: 'Europe Map & More Capitals' },
+      'wd-r-1229': { subject: 'RLA', title: 'CRAAP Test: Relevance, Accuracy & Sources' },
+      'wd-m-1230': { subject: 'Math', title: 'Integer Multiply, Divide & Number Sets' },
+      'wd-s-1230': { subject: 'Social Studies', title: 'Ancient Rome: Pompeii & Contributions' },
+      'wd-r-1230': { subject: 'RLA', title: 'Text Structures & Essay Parts' },
+      'wd-m-1231': { subject: 'Math', title: 'Break Wrap-Up Review' },
+      'wd-s-1231': { subject: 'Social Studies', title: 'Rome & Europe Wrap-Up' },
+      'wd-r-1231': { subject: 'RLA', title: 'Research, Essay & Presentation Wrap-Up' }
     }
   };
 })();
