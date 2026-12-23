@@ -1200,6 +1200,23 @@
     .break-banner .break-banner-go { margin-left: 0; }
     .plan-day { padding: .85rem .8rem .9rem; }
   }
+  /* Break Weekday Assignments */
+  .weekday-banner {
+    display: flex; align-items: center; gap: .85rem; margin: 0 0 1.1rem; padding: .95rem 1.05rem;
+    border-radius: 1rem; border: 2px solid #2a123c; color: #fff; text-decoration: none;
+    background: linear-gradient(120deg, #1d4e89, #6d2a86); box-shadow: 0 .35rem 0 #2a123c33;
+    min-height: 3.5rem;
+  }
+  .weekday-banner:hover { filter: brightness(1.06); }
+  .weekday-banner:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .weekday-banner .weekday-banner-icon { font-size: 1.9rem; line-height: 1; flex: 0 0 auto; }
+  .weekday-banner strong { display: block; font-size: 1.08rem; }
+  .weekday-banner span.weekday-banner-sub { display: block; font-size: .9rem; opacity: .95; }
+  .weekday-banner .weekday-banner-go { margin-left: auto; font-weight: 800; white-space: nowrap; flex: 0 0 auto; }
+  @media (max-width: 31rem) {
+    .weekday-banner { flex-wrap: wrap; }
+    .weekday-banner .weekday-banner-go { margin-left: 0; }
+  }
 </style>
 </head>
 <body>
@@ -1228,6 +1245,7 @@
     <nav class="nav-links" aria-label="Subjects">
       <a href="#home">Home</a>
       <a href="#break-plan">Break Plan</a>
+      <a href="#break-weekdays">Weekdays</a>
       <a href="#math">Math</a>
       <a href="#social-studies">Social Studies</a>
       <a href="#rla">RLA</a>
@@ -1249,6 +1267,11 @@
       <span class="break-banner-icon" aria-hidden="true">🎄</span>
       <span><strong>Christmas Break Plan</strong><span class="break-banner-sub" id="break-banner-sub">5 short days of practice, about 45 minutes each.</span></span>
       <span class="break-banner-go">Open plan →</span>
+    </a>
+    <a class="weekday-banner" href="#break-weekdays">
+      <span class="weekday-banner-icon" aria-hidden="true">📘</span>
+      <span><strong>Break Weekday Assignments</strong><span class="weekday-banner-sub" id="weekday-banner-sub">5 weekday sets for Dec 24 and Dec 28–31. Christmas Day and New Year’s Day are off.</span></span>
+      <span class="weekday-banner-go">Open days →</span>
     </a>
     <div class="bracelet" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <div class="index-cards">
@@ -1313,6 +1336,18 @@
       <progress id="plan-progress-bar" max="10" value="0" aria-label="Break Plan progress"></progress>
     </div>
     <div class="plan-days" id="plan-days"></div>
+  </section>
+  <section id="break-weekdays" class="screen" hidden aria-labelledby="break-weekdays-title">
+    <div class="index-heading">
+      <div class="kicker">Dec 24 and Dec 28–31 · about 30–50 minutes a day</div>
+      <h2 id="break-weekdays-title" tabindex="-1">Break Weekday Assignments</h2>
+      <p>These are the break weekdays that were not already on the Break Plan. Do math first, then Social Studies, then RLA. Each practice counts as passed at 70% or higher, and it moves to Completed on its subject page. Christmas Day and New Year’s Day are off.</p>
+    </div>
+    <div class="plan-progress" aria-live="polite">
+      <strong id="weekday-progress-text">0 of 15 passed</strong>
+      <progress id="weekday-progress-bar" max="15" value="0" aria-label="Break Weekday Assignments progress"></progress>
+    </div>
+    <div class="plan-days" id="weekday-days"></div>
   </section>
   <section id="math" class="screen" hidden aria-labelledby="math-title">
     <div class="index-heading"><h2 id="math-title" tabindex="-1">Math</h2><p>Choose an assignment to begin or continue.</p></div>
@@ -3409,6 +3444,7 @@
 </dialog>
 <script src="rla-weeks.js"></script>
 <script src="break-quizzes.js"></script>
+<script src="break-weekdays.js"></script>
 <script>
 (() => {
   'use strict';
@@ -6009,6 +6045,52 @@
   }
   mountBreakQuizzes();
 
+  function mountWeekdayQuizzes() {
+    const mount = document.getElementById('rla-mount');
+    if (!mount || !Array.isArray(window.BREAK_WEEKDAY_QUIZZES)) return;
+    window.BREAK_WEEKDAY_QUIZZES.filter(breakQuizOk).forEach(quiz => {
+      const route = BREAK_SUBJECT_ROUTES[quiz.subject];
+      const active = document.getElementById(quiz.subject + '-active');
+      if (!active) return;
+      const card = document.createElement('article');
+      card.className = 'index-card assignment-card';
+      card.dataset.assignment = quiz.id;
+      card.dataset.subject = quiz.subject;
+      card.dataset.order = String(typeof quiz.order === 'number' ? quiz.order : 0);
+      const link = document.createElement('a');
+      link.href = '#' + quiz.id;
+      const kicker = document.createElement('div');
+      kicker.className = 'kicker';
+      kicker.textContent = quiz.kicker;
+      const title = document.createElement('h3');
+      title.textContent = quiz.title;
+      const blurb = document.createElement('p');
+      blurb.textContent = quiz.blurb || '';
+      const cardScore = document.createElement('p');
+      cardScore.className = 'card-score';
+      cardScore.dataset.scoreFor = quiz.id;
+      cardScore.hidden = true;
+      const cardPass = document.createElement('p');
+      cardPass.className = 'pass-note';
+      cardPass.dataset.passFor = quiz.id;
+      cardPass.dataset.passKind = 'card';
+      cardPass.hidden = true;
+      link.append(kicker, title, blurb, cardScore, cardPass);
+      card.append(link);
+      active.append(card);
+      buildChoiceQuiz(quiz, {
+        mount,
+        kicker: quiz.kicker,
+        backHref: '#break-weekdays',
+        backLabel: 'Back to Weekday Assignments',
+        note: quiz.subject === 'rla' ? 'Read the practice passage on the question when one is shown. Take notes by hand if you want, not on this page.' : '',
+        dialogCopy: 'This clears answers for this practice only. Your other assignments stay as they are.'
+      });
+      breakScreenSubjects.set(quiz.id, route);
+    });
+  }
+  mountWeekdayQuizzes();
+
   function breakPlanItems(plan) {
     const ids = [];
     plan.days.forEach(day => day.items.forEach(id => ids.push(id)));
@@ -6100,6 +6182,91 @@
     box.replaceChildren();
     plan.days.forEach(day => box.append(dayCard(day, '')));
     if (plan.bonus && Array.isArray(plan.bonus.items)) box.append(dayCard(plan.bonus, 'plan-bonus'));
+  }
+
+  function renderWeekdayPlan() {
+    const plan = window.BREAK_WEEKDAYS;
+    const box = document.getElementById('weekday-days');
+    if (!plan || !box || !Array.isArray(plan.days)) return;
+    const labels = plan.labels || {};
+    const required = [];
+    plan.days.forEach(day => day.items.forEach(id => required.push(id)));
+    const passedCount = required.filter(id => completion.isCompleted(id)).length;
+    const progressText = document.getElementById('weekday-progress-text');
+    const progressBar = document.getElementById('weekday-progress-bar');
+    if (progressText) progressText.textContent = passedCount + ' of ' + required.length + ' passed' + (passedCount === required.length ? ' · Weekday assignments complete!' : '');
+    if (progressBar) { progressBar.max = String(required.length); progressBar.value = String(passedCount); }
+    const bannerSub = document.getElementById('weekday-banner-sub');
+    if (bannerSub) bannerSub.textContent = passedCount + ' of ' + required.length + ' passed · Dec 24 and Dec 28–31.';
+
+    function itemRow(id) {
+      const info = labels[id] || { subject: '', title: id };
+      const li = document.createElement('li');
+      li.className = 'plan-item';
+      const a = document.createElement('a');
+      a.href = '#' + id;
+      const text = document.createElement('span');
+      text.className = 'plan-item-text';
+      const subject = document.createElement('span');
+      subject.className = 'plan-subject';
+      subject.textContent = info.subject;
+      const title = document.createElement('span');
+      title.className = 'plan-title';
+      title.textContent = info.title;
+      text.append(subject, title);
+      const score = completion.scoreFor(id);
+      const best = score && score.bestScore;
+      const passed = completion.isCompleted(id);
+      if (best) {
+        const line = document.createElement('span');
+        line.className = 'plan-score';
+        line.textContent = 'Best score: ' + best.percent + '%';
+        text.append(line);
+      }
+      const badge = document.createElement('span');
+      badge.className = 'plan-badge';
+      if (passed) { badge.classList.add('is-pass'); badge.textContent = '✓ Passed'; }
+      else if (best) { badge.classList.add('is-retry'); badge.textContent = 'Keep going'; }
+      else { badge.textContent = 'Start'; }
+      a.append(text, badge);
+      li.append(a);
+      return { li, passed };
+    }
+
+    box.replaceChildren();
+    plan.days.forEach(day => {
+      const card = document.createElement('article');
+      card.className = 'plan-day';
+      const head = document.createElement('div');
+      head.className = 'plan-day-head';
+      const h3 = document.createElement('h3');
+      h3.textContent = day.label;
+      head.append(h3);
+      if (day.minutes) {
+        const minutes = document.createElement('span');
+        minutes.className = 'plan-minutes';
+        minutes.textContent = day.minutes;
+        head.append(minutes);
+      }
+      card.append(head);
+      if (day.note) {
+        const note = document.createElement('p');
+        note.className = 'plan-note';
+        note.textContent = day.note;
+        card.append(note);
+      }
+      const list = document.createElement('ul');
+      list.className = 'plan-items';
+      let all = true;
+      day.items.forEach(id => {
+        const row = itemRow(id);
+        if (!row.passed) all = false;
+        list.append(row.li);
+      });
+      if (all) card.classList.add('is-done');
+      card.append(list);
+      box.append(card);
+    });
   }
 
   const screens = [...document.querySelectorAll('.screen')];
@@ -6359,6 +6526,8 @@
   completion.onChange(renderSg);
   renderSg();
   refreshCompletionUI();
+  completion.onChange(renderWeekdayPlan);
+  renderWeekdayPlan();
   showRoute();
   setInterval(refreshLockouts, 250);
   window.addEventListener('hashchange', () => showRoute(true));
