@@ -1247,7 +1247,7 @@
     </div>
     <a class="break-banner" href="#break-plan">
       <span class="break-banner-icon" aria-hidden="true">🎄</span>
-      <span><strong>Christmas Break Plan</strong><span class="break-banner-sub" id="break-banner-sub">Break practices by day. Christmas Day and New Year’s Day are off.</span></span>
+      <span><strong>Christmas Break Plan</strong><span class="break-banner-sub" id="break-banner-sub">21 weekday practices. Weekends, Christmas Day, and New Year’s Day are off.</span></span>
       <span class="break-banner-go">Open plan →</span>
     </a>
     <div class="bracelet" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
@@ -1304,13 +1304,13 @@
   </section>
   <section id="break-plan" class="screen" hidden aria-labelledby="break-plan-title">
     <div class="index-heading">
-      <div class="kicker">Dec 21 – Dec 31 · about 30–55 minutes a day</div>
+      <div class="kicker">Weekdays, Dec 21 – Dec 31 · about 30–55 minutes a day</div>
       <h2 id="break-plan-title" tabindex="-1">Christmas Break Plan</h2>
-      <p>Do one day at a time. Each practice counts as passed at 70% or higher, and it moves to Completed on its subject page. Christmas Day and New Year’s Day are off.</p>
+      <p>Do one weekday at a time. Each practice counts as passed at 70% or higher, and it moves to Completed on its subject page. Weekends, Christmas Day, and New Year’s Day are off.</p>
     </div>
     <div class="plan-progress" aria-live="polite">
-      <strong id="plan-progress-text">0 of 25 passed</strong>
-      <progress id="plan-progress-bar" max="25" value="0" aria-label="Break Plan progress"></progress>
+      <strong id="plan-progress-text">0 of 21 passed</strong>
+      <progress id="plan-progress-bar" max="21" value="0" aria-label="Break Plan progress"></progress>
     </div>
     <div class="plan-days" id="plan-days"></div>
   </section>
@@ -6074,7 +6074,7 @@
     if (progressText) progressText.textContent = passedCount + ' of ' + required.length + ' passed' + (passedCount === required.length ? ' · Break Plan complete!' : '');
     if (progressBar) { progressBar.max = String(required.length); progressBar.value = String(passedCount); }
     const bannerSub = document.getElementById('break-banner-sub');
-    if (bannerSub) bannerSub.textContent = passedCount + ' of ' + required.length + ' passed · Christmas Day and New Year’s Day are off.';
+    if (bannerSub) bannerSub.textContent = passedCount + ' of ' + required.length + ' passed · Weekends, Christmas Day, and New Year’s Day are off.';
 
     function itemRow(id) {
       const info = labels[id] || { subject: '', title: id };

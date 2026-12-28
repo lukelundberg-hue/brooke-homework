@@ -12,7 +12,9 @@ Pushes to `main` publish this folder with GitHub Pages.
 
 ## Christmas Break Plan
 
-The Break Plan screen (#break-plan) lists the break days in date order: Dec 21, 22, 23, 24, 26, 27, 28, 29, 30, and 31, plus an optional bonus for Dec 19–20. Christmas Day and New Year’s Day are off. The earlier days keep two practices each. Dec 24 and Dec 28–31 each have a math practice, then Social Studies, then RLA. Its cards show live scores and a Passed badge from the same synced records, and a counter of how many of the 25 required practices are passed.
+The Break Plan screen (#break-plan) lists the break weekdays in date order: Dec 21, 22, 23, 24, 28, 29, 30, and 31. Weekends, Christmas Day, and New Year’s Day are off. Dec 21–23 keep two practices each. Dec 24 and Dec 28–31 each have a math practice, then Social Studies, then RLA. Its cards show live scores and a Passed badge from the same synced records, and a counter of how many of the 21 required practices are passed.
+
+Integers & Rational Numbers, Ancient Rome, Europe Geography, and the Unit 3 review stay on their subject pages, with back links to those pages. Fractions, Decimals & Percents stays on the Math page. None of those are scheduled on the Break Plan.
 
 The break quizzes and the plan live in break-quizzes.js and break-weekdays.js. Each quiz object has an id, a subject (math, social, or rla), and questions in the same format as the RLA weeks. The page adds a card to that subject's list and builds the quiz with the same check, hint, 2-minute wait, and 70% rules.
 
